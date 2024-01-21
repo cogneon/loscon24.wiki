@@ -7,6 +7,6 @@
 
 # Orga-Calls des loscon24 Teams
 
-- 02.02.2024
+- [02.02.2024](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-02.02.2024)
 - ...
 - 12.07.2024 (Retro)
