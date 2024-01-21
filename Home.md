@@ -7,6 +7,26 @@
 
 # Orga-Calls des loscon24 Teams
 
-- [02.02.2024](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-02.02.2024)
-- ...
+- [02.02.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-02.02.2024)
+- 09.02.
+- 16.02.
+- 23.02.
+- 01.03.
+- 08.03.
+- 15.03.
+- 22.03.
+- ~~29.03.~~ (Karfreitag)
+- 05.04.
+- 12.04.
+- 19.04.
+- 26.04.
+- 03.05.
+- 10.05.
+- 17.05.
+- 24.05.
+- 31.05.
+- 07.06.
+- 14.06.
+- 21.06.
+- 28.06.
 - 12.07.2024 (Retro)
