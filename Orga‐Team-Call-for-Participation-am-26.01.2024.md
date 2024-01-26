@@ -6,7 +6,7 @@ Der Termin ist für alle, die mit dem Gedanken spielen, mal im Orga-Team der [le
 - **Modus der Zusammenarbeit im Orga-Team:** Orga-Call Freitag (10:00-10:50 Uhr), Chat auf Discord ([Einladungslink](https://discord.gg/deQzp9ZNaR)), Aufgabenplanung hier auf Github ([Issues](https://github.com/cogneon/loscon24/issues))
 - **Thema 2024 "Die Wissensgefährten"** (AI als Wissensgefährte, Mensch-Mensch vs. Mensch-Maschine)
 - **Sub-Teams** (arbeiten an einzelnen "Gewerken" der loscon)
-  - Projektleitung (Vertragliches, Bestellungen, Haftung, Versicherung, Ticketing)
+  - Projektleitung (Vertragliches, Bestellungen, Haftung, Versicherung, Ticketing, Catering)
   - MOOC und Lerngruppen/Learning Circle
   - Veranstaltungsdesign und Flächenplanung
   - Content-Team (Programm-Planung)
