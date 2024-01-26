@@ -12,6 +12,7 @@ Der Termin ist für alle, die mit dem Gedanken spielen, mal im Orga-Team der [le
   - Content-Team (Programm-Planung)
   - Abendprogramm (Prompt Battle? SuperTuxKart Turnier mit eigenem Maskottchen?)
   - Community Management/Discord
+  - Welcome Team (Infodesk, Einlass)
   - Moderation
   - Deko und Merch
   - Auf-/Abbau (1.7. und 3.7. jeweils Nachmittags)
