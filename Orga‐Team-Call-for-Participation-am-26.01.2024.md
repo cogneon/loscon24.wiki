@@ -19,4 +19,5 @@ Der Termin ist für alle, die mit dem Gedanken spielen, mal im Orga-Team der [le
   - Video-/Livestream Team (Bühne/Plenum)
   - Podcast-Team (Podcast-Tisch(e), ersetzt Vernetzungsinseln)
   - Hybrid Team (Hybride Technik in Breakout Räumen, Room Buddies)
+  - Infoseiten
 - **Eure Fragen?**
