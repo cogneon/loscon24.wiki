@@ -17,5 +17,6 @@ Der Termin ist für alle, die mit dem Gedanken spielen, mal im Orga-Team der [le
   - Deko und Merch
   - Auf-/Abbau (1.7. und 3.7. jeweils Nachmittags)
   - Video-/Livestream Team (Bühne/Plenum)
+  - Podcast-Team (Podcast-Tisch(e), ersetzt Vernetzungsinseln)
   - Hybrid Team (Hybride Technik in Breakout Räumen, Room Buddies)
 - **Eure Fragen?**
