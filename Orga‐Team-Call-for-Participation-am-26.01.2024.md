@@ -20,4 +20,5 @@ Der Termin ist für alle, die mit dem Gedanken spielen, mal im Orga-Team der [le
   - Podcast-Team (Podcast-Tisch(e), ersetzt Vernetzungsinseln)
   - Hybrid Team (Hybride Technik in Breakout Räumen, Room Buddies)
   - Infoseiten
+  - Evaluation
 - **Eure Fragen?**
