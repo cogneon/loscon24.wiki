@@ -4,7 +4,7 @@ Der Termin ist für alle, die mit dem Gedanken spielen, mal im Orga-Team der [le
 - **Warum mitmachen?** Coole Truppe! Man lernt viel! Was für die eigene Organisation/Arbeit lernen! Guter Weg Anschluss an die Community zu bekommen! $DeinEigenerGrund
 - **Geschichte:** [KnowTech](https://wiki.cogneon.de/KnowTech) - [KnowTouch](https://wiki.cogneon.de/KnowTouch) - [lernOS](https://lernos.org) - [loscamp/loscon](https://wiki.cogneon.de/loscon)
 - **Modus der Zusammenarbeit im Orga-Team:** Orga-Call Freitag (10:00-10:50 Uhr), Chat auf Discord ([Einladungslink](https://discord.gg/deQzp9ZNaR)), Aufgabenplanung hier auf Github ([Issues](https://github.com/cogneon/loscon24/issues))
-- Thema 2024 "Die Wissensgefährten" (AI als Wissensgefährte, Mensch-Mensch vs. Mensch-Maschine)
+- **Thema 2024 "Die Wissensgefährten"** (AI als Wissensgefährte, Mensch-Mensch vs. Mensch-Maschine)
 - Sub-Teams (arbeiten an einzelnen "Gewerken" der loscon)
   - Projektleitung (Vertragliches, Bestellungen, Haftung, Versicherung, Ticketing)
   - MOOC und Lerngruppen/Learning Circle
