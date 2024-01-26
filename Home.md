@@ -30,4 +30,6 @@
 - 14.06.
 - 21.06.
 - 28.06.
+- 01.07. - Einsatzbesprechung (Nachmittags)
+- 02.07. - loscon24
 - 12.07.2024 (Retro)
