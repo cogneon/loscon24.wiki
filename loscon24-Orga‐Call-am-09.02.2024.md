@@ -8,7 +8,7 @@
 1. Veranstaltungsdesign ([Issue #1](https://github.com/cogneon/loscon24/issues/1))
    1. Kopplung mit MOOC (darüber Learning Circle)
    1. Entfall Vernetzungsinseln?
-   1. Vorbelegte Sessions vs. echte Barcamp Sessions 1:1? (Session Owner Briefing VOR loscon)
+   1. Vorbelegte Sessions vs. echte Barcamp Sessions 1:1? Sessions zur Vorab-Webkonferenz pitchen (Session Owner Briefing VOR loscon)
    1. Englischer Track und Simultanübersetzung
    1. Abendprogramm (Promptathon, SuperTuxKart Turnier mit neuem lernOS Maskottchen)
    1. Coworking-Slot Tag 1 Vormittag
