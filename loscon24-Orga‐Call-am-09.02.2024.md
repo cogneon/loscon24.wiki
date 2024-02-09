@@ -1,5 +1,6 @@
 # Themen
 1. Willkommen!
+1. Infrastruktur für das Orga-Team (Github Wiki/Issues/Code/Discussion, Discord, Email)
 1. Überblick - Was bisher schon geschah
    1. Landing Page mit Basisinfos und Ticketshop verfügbar (bitte alle anmelden!)
    1. Anmeldungen: vor Ort 22/150, Online 11/150
