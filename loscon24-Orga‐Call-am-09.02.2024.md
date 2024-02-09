@@ -2,6 +2,7 @@
 1. Willkommen!
 1. Überblick - Was bisher schon geschah
    1. Landing Page mit Basisinfos und Ticketshop verfügbar (bitte alle anmelden!)
+   1. Anmeldungen: vor Ort 22/150, Online 11/150
    1. [loscon24 Infoseiten](https://loscon.lernos.org/) nach Vorbild [37C3 Infoseiten](https://events.ccc.de/congress/2023/infos/) aufgebaut (soll Infomails und Blogs reduzieren und "single point of truth" schaffen
 1. Veranstaltungsdesign ([Issue #1](https://github.com/cogneon/loscon24/issues/1))
    1. Kopplung mit MOOC (darüber Learning Circle)
