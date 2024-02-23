@@ -24,3 +24,5 @@
 - Seminarraum 8
 - Seminarraum 9 (groß)
 - Lager
+
+Namensideen Breakouts: Auenland, Mordor, Gandalf, Aragorn, Frodo, Legolas, Mordor
