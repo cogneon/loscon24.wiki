@@ -6,11 +6,12 @@
    - Ab 13:00 Aufbaulogistik
    - Ab 18:00 Vorabend-Event
 - Tag 1 (2.7.)
-   - Coworking
-   - Mittagessen?
+   - Coworking (ab 09:00), auch für Come-to-gether für MOOC-Gruppe
+   - Mittagessen? (BYOF, Formular für Essen-Voucher JHB)
    - 13:00 Eröffnung
-   - 13:30 Impulsvorträge
-   - 17:00 Lightning Talks
+   - 13:30 Impulsvorträge (1h)
+   - Vernetzungsaktivität (1h)
+   - 17:00 Lightning Talks (1h)
 - Tag 2 (2.7.)
 
 # Flächenplan
