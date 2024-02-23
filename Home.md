@@ -5,6 +5,19 @@
 - E-Mail: loscon@cogneon.io (noch nicht eingerichtet)
 - loscon23 Lessons Learned und Empfehlungen: https://wiki.cogneon.de/LernOS_Convention_2023#Lessons_Learned_und_Evaluation
 
+# Gewerke und Teams
+1. Programm- und Raumplanung - Gestaltung des Programmrasters, der Inhaltsarten, Call for Participation, Programmgestaltung, Programm & Themen auf Räumlichkeiten verteilen.
+1. Website & Social-Media-Begleitung - Übergeordneter Blick auf die loscon24 Infoseite, Bestückung der Social Media Kanäle Linkedin und Mastodon
+1. Promo & Ticketing (ab 1.3.) - Bekanntmachen der Veranstaltung, dafür sorgen, dass sich die richtigen Leute zum Event anmelden, Administration rund um Ticketkauf.
+1. International & Übersetzung - Nicht-deutschsprachige Zielgruppe der loscon, Liveübersetzung einzelner Programmpunkte (Hauptsprache der Veranstaltung ist deutsch)
+1. MOOC & Learning Circle - Begleitung des lernOS KI MOOCs, darüber werden die ersten Lerngruppen gebildet, Lerngruppen-Betreuung bei der Veranstaltung
+1. Technik - Erstellung des Technik-Konzepts für die Veranstaltung (Plenum, Breakouts, Netzwerk, Toolset).
+1. Welcome & Empfang - Community Management, um Leute in der Gemeinschaft und beim Empfang willkommen zu heißen und einen möglichst guten Start zu ermöglichen.
+1. Moderation - Haupt- und Zwischenmoderation bei Vorab-Webkonferen und an den beiden Veranstaltungstagen (vor Ort und Online).
+1. Room & Remote Buddies - Betreuung der Breakout-Räume, Unterstützung der Session/Assembly Owner für einen reibungslosen Ablauf der hybriden Sessions ("perfectly hybrid")
+1. Art & Deko - Visuelles & auditives Design der Veranstaltung, Materialien und Spots vor Ort (Poster, Sticker, Lego-Tisch, Licht, Musik etc.)
+1. Abendprogramm - hybrides Abendprogramm über das informelle Beisammensein hinaus.
+
 # Orga-Calls des loscon24 Teams
 
 - [26.01.](https://github.com/cogneon/loscon24/wiki/Orga%E2%80%90Team-Call-for-Participation-am-26.01.2024) - Orga-Team CfP
