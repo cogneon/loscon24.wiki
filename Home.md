@@ -10,7 +10,7 @@
 - [26.01.](https://github.com/cogneon/loscon24/wiki/Orga%E2%80%90Team-Call-for-Participation-am-26.01.2024) - Orga-Team CfP
 - 02.02.] (entfallen wg. Krankheit)
 - [09.02.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-09.02.2024)
-- 16.02.
+- 16.02. (entfallen wg. Ferien)
 - 23.02.
 - 01.03.
 - 08.03.
