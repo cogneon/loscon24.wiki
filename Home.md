@@ -24,7 +24,7 @@
 - [09.02.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-09.02.2024)
 - 16.02. (entfallen wg. Ferien)
 - [23.02.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-23.02.2024)
-- 01.03.
+- [01.03.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-01.03.2024)
 - 08.03.
 - 15.03.
 - 22.03.
