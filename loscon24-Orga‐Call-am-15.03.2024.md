@@ -8,6 +8,7 @@
 - Call for Participation
    - Start 18.03. (2 Wochen zu spät)
    - Ansatz zur Diskussion: Impulse (1-2) und Lightning Talks zu KI, Session an Tag 2 offen, kann KI, muss aber nicht (nicht alle Leitfäden haben mit KI zu tun)
+- Termine Ostern
 
 # Themen MOOC Orga
 - Mapping Themen/Katas auf Wochen
