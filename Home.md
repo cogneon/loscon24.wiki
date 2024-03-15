@@ -11,11 +11,11 @@
 1. [MOOC & Learning Circle](https://github.com/cogneon/loscon24/wiki/MOOC-&-Learning-Circle) - Begleitung des lernOS KI MOOCs, darüber werden die ersten Lerngruppen gebildet, Lerngruppen-Betreuung bei der Veranstaltung
 1. International & Übersetzung - Nicht-deutschsprachige Zielgruppe der loscon, Liveübersetzung einzelner Programmpunkte (Hauptsprache der Veranstaltung ist deutsch)
 1. Technik - Erstellung des Technik-Konzepts für die Veranstaltung (Plenum, Breakouts, Netzwerk, Toolset).
+1. Abendprogramm - hybrides Abendprogramm über das informelle Beisammensein hinaus.
 1. Welcome & Empfang - Community Management, um Leute in der Gemeinschaft und beim Empfang willkommen zu heißen und einen möglichst guten Start zu ermöglichen.
 1. Moderation - Haupt- und Zwischenmoderation bei Vorab-Webkonferen und an den beiden Veranstaltungstagen (vor Ort und Online).
 1. Room & Remote Buddies - Betreuung der Breakout-Räume, Unterstützung der Session/Assembly Owner für einen reibungslosen Ablauf der hybriden Sessions ("perfectly hybrid")
 1. Art & Deko - Visuelles & auditives Design der Veranstaltung, Materialien und Spots vor Ort (Poster, Sticker, Lego-Tisch, Licht, Musik etc.)
-1. Abendprogramm - hybrides Abendprogramm über das informelle Beisammensein hinaus.
 
 # Orga-Calls des loscon24 Teams
 
