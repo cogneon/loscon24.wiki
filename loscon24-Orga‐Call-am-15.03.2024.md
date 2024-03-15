@@ -13,4 +13,4 @@
 # Themen MOOC Orga
 - Mapping Themen/Katas auf Wochen
 - Termine Livesessions
-- Web-Präsentation u.a. für Lerngruppen
+- [Web-Präsentation](https://loscon.lernos.org/de-slides) u.a. für Lerngruppen
