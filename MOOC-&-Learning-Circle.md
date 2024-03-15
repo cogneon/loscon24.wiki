@@ -3,6 +3,8 @@ Link meetup.com: https://www.meetup.com/cogneon/events/297769514/
 
 ## Agenda Livesessions
 - 06.05., 13-14 Uhr
+   - Thema 1
+   - Thema 2
 - 15.05., 13-14 Uhr
 - 03.06., 13-14 Uhr
 - 10.06., 13-14 Uhr
