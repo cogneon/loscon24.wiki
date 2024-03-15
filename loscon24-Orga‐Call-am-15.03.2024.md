@@ -1,4 +1,5 @@
 # Themen
+- loscon24 Flyer
 - lernOS KI MOOC
    - Preview Trailer ;-)
    - Newsletter und Trailer gehen Montag 18.03. raus
