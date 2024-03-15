@@ -1,5 +1,7 @@
 # MOOC
-Link meetup.com: https://www.meetup.com/cogneon/events/297769514/
+## Quicklinks
+- Link meetup.com: https://www.meetup.com/cogneon/events/297769514/
+- Folien: https://loscon.lernos.org/de-slides
 
 ## Agenda Livesessions
 - 06.05., 13-14 Uhr
