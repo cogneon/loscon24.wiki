@@ -5,13 +5,13 @@
 - Lernen in Gruppen: https://lernos.org/de/2-learning-circle/
 
 ## Agenda Livesessions
-- 06.05., 13-14 Uhr
+- 06.05., 13-14 Uhr (Kata 0, 1, 2)
    - Thema 1
    - Thema 2
-- 15.05., 13-14 Uhr
-- 03.06., 13-14 Uhr
-- 10.06., 13-14 Uhr
-- 17.06., 13-14 Uhr
+- 15.05., 13-14 Uhr (Kata 3, 4, 5)
+- 03.06., 13-14 Uhr (Kata 6, 7, 8, 9)
+- 10.06., 13-14 Uhr (Kata 10, 11)
+- 17.06., 13-14 Uhr (Kata 12)
 
 ## Ideen
 - in Woche 2-5 die ersten 15-20 Minuten für Reflexion verwenden (z.B. mit MS Forms, Mentimeter)
