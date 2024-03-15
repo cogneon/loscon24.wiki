@@ -29,7 +29,7 @@
 - [15.03.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-15.03.2024)
 - 22.03.
 - ~~29.03.~~ (Karfreitag)
-- 05.04.
+- 05.04. (Simon Urlaub)
 - 12.04.
 - 19.04.
 - 26.04.
