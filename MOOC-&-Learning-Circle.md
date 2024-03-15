@@ -2,6 +2,7 @@
 ## Quicklinks
 - Link meetup.com: https://www.meetup.com/cogneon/events/297769514/
 - Folien: https://loscon.lernos.org/de-slides
+- Lernen in Gruppen: https://lernos.org/de/2-learning-circle/
 
 ## Agenda Livesessions
 - 06.05., 13-14 Uhr
