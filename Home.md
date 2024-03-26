@@ -27,8 +27,8 @@
 - [01.03.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-01.03.2024)
 - 08.03. (entfallen wg. DATEV DigiCamp Probeaufbau)
 - [15.03.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-15.03.2024)
-- 22.03.
-- ~~29.03.~~ (Karfreitag)
+- ~~22.03.~~
+- 26.03. (verschoben wg. Karfreitag)
 - 05.04. (Simon Urlaub)
 - 12.04.
 - 19.04.
