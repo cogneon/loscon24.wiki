@@ -6,4 +6,5 @@
    - [kimooc24 Linkedin Event](https://www.linkedin.com/events/7178296954236407808/comments/) - gerne alle spannende Leute über Invite-Funktion
    - kimooc24 auf P2PU (lege ich im Lauf der Woche an, Alternative zu Peerfinder), wollen wir P2PU-Material aus dem Hilfebereich im MOOC verwenden?
 - [loscon24 Call for Participation](https://pretalx.com/loscon24/cfp): geht an Leitfaden Teams, im Mai für "General Public" (Lightning Talks für Teams aus MOOC, Sessions für alle)
+- Infomail: Discord-Chat, kimooc24 Map, noch was?
 - Grafiken für Linkedin/Mastodon
