@@ -13,6 +13,7 @@
    - Vernetzungsaktivität (1h)
    - 17:00 Lightning Talks (1h)
 - Tag 2 (2.7.)
+   - Bei DJH anfragen, ob wir einen Tisch für Frühstückende reservieren könne (selbstorganisiert, Selbstzahler)
    - 09:00 Gemeinsamer Start
    - 10:00 Sessionrunde 1
    - 11:00 Sessionrunde 2
