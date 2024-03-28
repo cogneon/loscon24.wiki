@@ -3,7 +3,7 @@
 # Programm
 - Aufbau (1.7.)
    - 12:00 Treffen Akademie & Essen
-   - Ab 13:00 Aufbaulogistik
+   - Ab 13:00 Aufbau
    - Ab 18:00 Vorabend-Event
 - Tag 1 (2.7.)
    - Coworking (ab 09:00), auch für Come-to-gether für MOOC-Gruppe
@@ -13,16 +13,22 @@
    - Vernetzungsaktivität (1h)
    - 17:00 Lightning Talks (1h)
 - Tag 2 (2.7.)
+   - 10:00 Sessionrunde 1
+   - 11:00 Sessionrunde 2
+   - 13:15 Sessionrunde 3
+   - 14:15 Sessionrunde 4
+   - 15:15 Sessionrunde 5?
+
 
 # Flächenplan
-- Vorplatz
-- Foyer EG
-- Foyer 1. Stock (loscon23 Vernetzungsinseln)
-- Eppeleinsaal
-- Seminarraum 6 (groß)
-- Seminarraum 7
-- Seminarraum 8
-- Seminarraum 9 (groß)
-- Lager
+- Vorplatz: Freifläche
+- Foyer EG: Check-in rechts am Eingang, Garderobe links (ohne Garantie), Restfläche Merch + Catering
+- Foyer 1. Stock: Podcast-Tisch, Bereich zum chillen und für selbstorganisierte Sessions (keine Vernetzungsinseln)
+- Eppeleinsaal: Tische in Reihen senkrecht zur Bühne, Stromverteiler an jedem Tisch
+- Seminarraum 6 (groß): Sessionraum (Gondor)
+- Seminarraum 7 (Rohan)
+- Seminarraum 8 (Auenland)
+- Seminarraum 9 (groß) (Mordor)
+- Lager: hier können wir unseren Kram abstellen (nur Orga, nicht Tln.)
 
-Namensideen Breakouts: Auenland, Mordor, Gandalf, Aragorn, Frodo, Legolas, Mordor
+Namensideen Breakouts: Gondor, Rohan, Auenland, Mordor (Nicht genommen: Personen: Gandalf, Aragorn, Frodo, Legolas)
