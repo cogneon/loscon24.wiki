@@ -20,6 +20,8 @@
    - 14:15 Sessionrunde 4
    - Abschlussrunde, Austausch auch für Online
 
+Idee: 5. Track als Audio-only mit Bewegung, Burggarten nutzen (In CfP als Haken bei Sessions einfügen)
+
 
 # Flächenplan
 - Vorplatz: Freifläche
