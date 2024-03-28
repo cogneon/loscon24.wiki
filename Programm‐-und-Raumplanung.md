@@ -13,11 +13,12 @@
    - Vernetzungsaktivität (1h)
    - 17:00 Lightning Talks (1h)
 - Tag 2 (2.7.)
+   - 09:00 Gemeinsamer Start
    - 10:00 Sessionrunde 1
    - 11:00 Sessionrunde 2
    - 13:15 Sessionrunde 3
    - 14:15 Sessionrunde 4
-   - 15:15 Sessionrunde 5?
+   - Abschlussrunde, Austausch auch für Online
 
 
 # Flächenplan
