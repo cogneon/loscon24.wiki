@@ -1,10 +1,12 @@
 # Themen
-- **lernOS KI MOOC** #18
+- **lernOS KI MOOC** [#18](https://github.com/cogneon/loscon24/issues/18)
    - [lernOS KI MOOC](https://loscon.lernos.org/de/kimooc24/)
    - [lernOS KI Leitfaden](https://ai.lernos.org)
    - Lerngruppen in Organisationen (Continental, Festo, Bayer, Schweizer Post, SAP) -> Möglichkeit ICS-Datei mit Einwahllink, weil sie sich nicht  extern z.B. bei meetup.com anmelden dürfen
+   - Lerngruppen in Regionen (bisher [Bern](https://community.cogneon.de/t/lernos-convention-2024-am-satelliten-standort-bern/3989), [Nürnberg](https://community.cogneon.de/t/lernos-ki-mooc-in-der-cogneon-akademie-nuernberg-de/3976)), Möglichkeit Landing Pages in CONNECT anzulegen
    - Offener Punkt: aktive Rollen bei Livesessions im MOOC (bisher: Simon, Doris, Ute) (Simon klärt)
+   - Offener Punkt: Abschluss am Freitag 21.6. (hybrid aus der Cogneon Akademie)
 - **loscon24**
    - Einladung CfP an Leitfaden-Teams ist noch nicht raus, nächste Woche (Simon)
    - Zusage Moderation vor Ort: Victoria (Online: Sandra), Details noch offen
-   - 
+   - Infomail an alle bereits angemeldeten Teilnehmer:innen (Stand 10.4.: 103, 74 vor Ort, 29 Online) (Einladung zum MOOC, Hinweis auf Lerngruppen, Hinweis auf Map)
