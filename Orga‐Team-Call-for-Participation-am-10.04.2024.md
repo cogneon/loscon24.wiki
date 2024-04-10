@@ -6,7 +6,7 @@
    - Lerngruppen in Regionen (bisher [Bern](https://community.cogneon.de/t/lernos-convention-2024-am-satelliten-standort-bern/3989), [Nürnberg](https://community.cogneon.de/t/lernos-ki-mooc-in-der-cogneon-akademie-nuernberg-de/3976)), Möglichkeit Landing Pages in CONNECT anzulegen
    - Offener Punkt: aktive Rollen bei Livesessions im MOOC (bisher: Simon, Doris, Ute) (Simon klärt)
    - Offener Punkt: Abschluss am Freitag 21.6. (hybrid aus der Cogneon Akademie)
-   - Idee: Etherpad oder Social Wall zum Zeigen der Ergebnisse
+   - Idee: Etherpad oder Social Wall zum Zeigen der Ergebnisse (#kimooc24aha für Mastowall)
 - **loscon24**
    - Einladung CfP an Leitfaden-Teams ist noch nicht raus, nächste Woche (Simon)
    - Zusage Moderation vor Ort: Victoria (Online: Sandra), Details noch offen
