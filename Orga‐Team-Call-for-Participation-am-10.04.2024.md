@@ -10,3 +10,4 @@
    - Einladung CfP an Leitfaden-Teams ist noch nicht raus, nächste Woche (Simon)
    - Zusage Moderation vor Ort: Victoria (Online: Sandra), Details noch offen
    - Infomail an alle bereits angemeldeten Teilnehmer:innen (Stand 10.4.: 103, 74 vor Ort, 29 Online) (Einladung zum MOOC, Hinweis auf Lerngruppen, Hinweis auf Map)
+   - T-15-Problem in der Liveschalte diskutieren
