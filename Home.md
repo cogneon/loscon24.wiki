@@ -31,7 +31,7 @@
 - [26.03.](https://github.com/cogneon/loscon24/wiki/Orga%E2%80%90Team-Call-for-Participation-am-26.03.2024) (verschoben wg. Karfreitag)
 - ~~05.04.~~ (entfällt wg. Urlaub Simon)
 - 12.04.
-- 19.04.
+- [19.04.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-19.04.2024)
 - 26.04.
 - 03.05.
 - 10.05.
