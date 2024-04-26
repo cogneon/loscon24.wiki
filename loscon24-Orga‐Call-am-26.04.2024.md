@@ -1,6 +1,8 @@
 # Themen
 
-1. Idee aus CLC Promptathon/Prompt Battle & C3Managers Meetup: MS Designer für Prompt Battle auf loscon24 verwenden
+1. Status und Uptades
+   1. Anmeldungen (vor Ort/Online): 108 (76/32)
+   1. Idee aus CLC Promptathon/Prompt Battle & C3Managers Meetup: MS Designer für Prompt Battle auf loscon24 verwenden
 1. Status kicmooc24
    1. Anmeldungen 450+
    1. Moderation machen Doris und Simon
