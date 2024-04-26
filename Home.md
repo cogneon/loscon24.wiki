@@ -32,7 +32,7 @@
 - ~~05.04.~~ (entfällt wg. Urlaub Simon)
 - 10.04. (vorgezogen wg. Schulung, haben nicht alle mitbekommen)
 - [19.04.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-19.04.2024)
-- 26.04.
+- [26.04.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-26.04.2024)
 - 03.05.
 - 10.05.
 - 17.05.
