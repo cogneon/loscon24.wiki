@@ -11,4 +11,5 @@
    1. Simon hat alle Themen aus dem letzten Orga-Call übertragen
    1. Zu allen Tickets Menschen zuordnen (Hutträger:innen bestimmen)
    1. So weit Zeit reicht, Inhalte der Next-Actions-Tickets besprechen
+1. Test Simultanübersetzung in Teams (wann?)
 1. Nächster Termin: 3.5.
