@@ -39,6 +39,7 @@ Namensideen Breakouts: Gondor, Rohan, Auenland, Mordor (Nicht genommen: Personen
 
 # Wer ist wann da?
 | Name | Tag 0 | Tag 1 | Tag 2 | Hauptrolle | Bemerkung |
+| --- | --- | --- | --- | --- | --- |
 | Sabrina | ❌ | ❎ | --- | --- | --- |
 
 Sabrina: online auf jeden Fall, aber dienstliche Termine
