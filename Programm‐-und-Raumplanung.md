@@ -50,7 +50,7 @@ Namensideen Breakouts: Gondor, Rohan, Auenland, Mordor (Nicht genommen: Personen
 | Marcel | ❓ | ❎ | ❎ | ❎ | --- | mit Stefan und Ruben |
 | Martin | ❓ | ❎ | ❎ | ❌ | --- | Deadline 1530-1600, was heißt das? |
 | Nicole | Vor Ort | ❌ | ❎ | ❎ |  | in DJH, Vorabend wahrscheinlich nicht |
-| Oliver | ❓ | ❓ | ❓ | ❓ | --- | |
+| Oliver | Vor Ort | ❎ | ❎ | ❎ | --- | Tag 0 abends |
 | Sabrina | Online | ❌ | ❎ | ❎ | --- | Dienstliche Termin zwischenrein |
 | Sandra | Online | ❌ | ❎ | ❎ | --- | Tag 1 nur bis 14:30h|
 | Simon | Vor Ort | ❎ | ❎ | ❎ | --- | --- |
