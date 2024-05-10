@@ -49,9 +49,42 @@ Namensideen Breakouts: Gondor, Rohan, Auenland, Mordor (Nicht genommen: Personen
 | Manuel | Vor Ort | ❎ | ❎ | ❎ | --- | Kann beim Aufbau helfen |
 | Marcel | ❓ | ❎ | ❎ | ❎ | --- | mit Stefan und Ruben |
 | Martin | ❓ | ❎ | ❎ | ❌ | --- | Deadline 1530-1600, was heißt das? |
-| Nicole | ❓ | ❌ | ❎ | ❎ | --- | in DJH, Vorabend wahrscheinlich nicht |
+| Nicole | Vor Ort | ❌ | ❎ | ❎ | MC? | in DJH, Vorabend wahrscheinlich nicht |
 | Oliver | ❓ | ❓ | ❓ | ❓ | --- | |
 | Sabrina | Online | ❌ | ❎ | ❎ | --- | Dienstliche Termin zwischenrein |
 | Sandra | Online | ❌ | ❎ | ❎ | --- | Tag 1 nur bis 14:30h|
 | Simon | Vor Ort | ❎ | ❎ | ❎ | --- | --- |
 | Susann| ❓ | ❓ | ❓ | ❓ | --- | |
+
+# Ablaufplan
+## Tag 0 (01.07.)
+- 12:00 Treffen zum Mittagessen in der Cogneon Akademie
+- 13:00 Verladen Material
+- 14:00 Aufbau in der Burg
+- 17:00 Ende Aufbau
+- Vorabendevent (nuedigital Opening Night, [Anmeldung](https://nuernberg.digital/programm/details/nuernberg-digital-festival-2024-opening.html))
+
+## Tag 1 (02.07.)
+- 08:00 Treffen in der Burg
+- 09:00 Check-in/Einlass geöffnet
+- 11:30 Mittagessen in der Jugendherberge (Gutscheine notwendig)
+- 13:00 Eröffnung loscon
+- 13:15 Impulsvorträge
+- ???
+- 17:00 Lightning Talks
+- 18:00 Abendessen
+- 20:00 Abendprogramm (Promptathon)
+- 22:00 Ende Tag 1 (Nachtruhe Jugendherberge)
+
+# Tag 2 (03.07.)
+- 08:00 Treffen in Burg
+- 08:30 Check-in/Einlass geöffnet
+- 09:00 Session-Pitch
+- 10:00 Start Sessionrunde 1
+- 11:00 Start Sessionrunde 2
+- 11:45 Mittagspause
+- 13:15 Start Sessionrunde 3
+- 14:15 Start Sessionrunde 4
+- 15:15 Abschlussrunde
+- 16:00 Ende, Start Abbau
+- 18:00 Org-Team has left the building
