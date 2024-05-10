@@ -6,7 +6,7 @@
 - loscon23 Lessons Learned und Empfehlungen: https://wiki.cogneon.de/LernOS_Convention_2023#Lessons_Learned_und_Evaluation
 
 # Gewerke und Teams
-1. [Programm- und Raumplanung](https://github.com/cogneon/loscon24/wiki/Programm%E2%80%90-und-Raumplanung) - Gestaltung des Programmrasters, der Inhaltsarten, Call for Participation, Programmgestaltung, Programm & Themen auf Räumlichkeiten verteilen.
+1. [Programm- und Raumplanung](https://github.com/cogneon/loscon24/wiki/Programm%E2%80%90-und-Raumplanung) - Gestaltung des Programmrasters, der Inhaltsarten, Call for Participation, Programmgestaltung, Programm & Themen auf Räumlichkeiten verteilen. Einsatzplan (wer macht was)
 1. [Infoseiten & Kommunikation](https://github.com/cogneon/loscon24/wiki/Infoseiten-und-Kommunikation) (ab 4.3.) - Übergeordneter Blick auf die loscon24 Infoseite, Bestückung der Social Media Kanäle Linkedin und Mastodon. Bekanntmachen der Veranstaltung, dafür sorgen, dass sich die richtigen Leute zum Event anmelden, Administration rund um Ticketkauf.
 1. [MOOC & Learning Circle](https://github.com/cogneon/loscon24/wiki/MOOC-&-Learning-Circle) - Begleitung des lernOS KI MOOCs, darüber werden die ersten Lerngruppen gebildet, Lerngruppen-Betreuung bei der Veranstaltung
 1. International & Übersetzung - Nicht-deutschsprachige Zielgruppe der loscon, Liveübersetzung einzelner Programmpunkte (Hauptsprache der Veranstaltung ist deutsch)
