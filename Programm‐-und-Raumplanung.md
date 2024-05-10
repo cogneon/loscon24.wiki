@@ -36,3 +36,17 @@ Idee: 5. Track als Audio-only mit Bewegung, Burggarten nutzen (In CfP als Haken 
 - Lager: hier können wir unseren Kram abstellen (nur Orga, nicht Tln.)
 
 Namensideen Breakouts: Gondor, Rohan, Auenland, Mordor (Nicht genommen: Personen: Gandalf, Aragorn, Frodo, Legolas)
+
+# Wer ist wann da?
+| Name | Tag 0 | Tag 1 | Tag 2 | Hauptrolle | Bemerkung |
+| Sabrina | ❌ | ❎ | --- | --- | --- |
+
+Sabrina: online auf jeden Fall, aber dienstliche Termine
+Christian: 2./3. da (übernachtet Nürnberg)
+Manuel: 2./3. da, kann am 1. aufbauen
+Sandra: online, 2. bis 14:30, 3. komplett
+Hans: komplett da, auch 1.
+Anke: 2./3. vor Ort
+Martin: 1./2. Deadline 1530-1600, am 3. nicht
+Nicole: 2./3. vor Ort (in DJH), Vorabend wahrscheinlich nicht
+Marcel: 1.-3. (mit Stefan und Ruben)
