@@ -40,16 +40,14 @@ Namensideen Breakouts: Gondor, Rohan, Auenland, Mordor (Nicht genommen: Personen
 # Wer ist wann da?
 | Wer | Wo | Tag 0 | Tag 1 | Tag 2 | Hauptrolle(n) | Bemerkung |
 | --- | --- | --- | --- | --- | --- | --- |
+| Anke | Vor Ort | ❌ | ❎ | ❎ | --- | |
 | Christian | Vor Ort | ❌ | ❎ | ❎ | --- | Übernachtet in Nürnberg |
+| Hans | Vor Ort | ❎ | ❎ | ❎ | --- | |
+| Manuel | Vor Ort | ❎ | ❎ | ❎ | --- | Kann beim Aufbau helfen |
+| Marcel | | ❎ | ❎ | ❎ | --- | mit Stefan und Ruben |
+| Martin | | ❎ | ❎ | ❌ | --- | Deadline 1530-1600, was heißt das? |
+| Nicole | | ❌ | ❎ | ❎ | --- | in DJH, Vorabend wahrscheinlich nicht |
 | Sabrina | Online | ❌ | ❎ | ❎ | --- | Dienstliche Termin zwischenrein |
+| Sandra | Online | ❌ | ❎ | ❎ | --- | Tag 1 nur bis 14:30h|
 | Simon | Vor Ort | ❎ | ❎ | ❎ | --- | --- |
 | | | ❌ | ❎ | ❎ | --- | |
-
-Christian: 2./3. da (übernachtet Nürnberg)
-Manuel: 2./3. da, kann am 1. aufbauen
-Sandra: online, 2. bis 14:30, 3. komplett
-Hans: komplett da, auch 1.
-Anke: 2./3. vor Ort
-Martin: 1./2. Deadline 1530-1600, am 3. nicht
-Nicole: 2./3. vor Ort (in DJH), Vorabend wahrscheinlich nicht
-Marcel: 1.-3. (mit Stefan und Ruben)
