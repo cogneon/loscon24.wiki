@@ -44,12 +44,12 @@ Namensideen Breakouts: Gondor, Rohan, Auenland, Mordor (Nicht genommen: Personen
 | Benedikt | Vor Ort | ❎ | ❎ | ❎ | Technik FOH | Teams |
 | Christian | Vor Ort | ❌ | ❎ | ❎ | --- | Übernachtet in Nürnberg |
 | Frank | ❓ | ❓ | ❓ | ❓ | Koord. Einlass/Infodesk | |
-| Hans | Vor Ort | ❎ | ❎ | ❎ | Betr. Room Buddies | |
+| Hans | Vor Ort | ❎ | ❎ | ❎ | MC, Betr. Room Buddies | |
 | Magnus | ❓ | ❓ | ❓ | ❓ | Technik FOH | Kamera |
 | Manuel | Vor Ort | ❎ | ❎ | ❎ | --- | Kann beim Aufbau helfen |
 | Marcel | ❓ | ❎ | ❎ | ❎ | --- | mit Stefan und Ruben |
 | Martin | ❓ | ❎ | ❎ | ❌ | --- | Deadline 1530-1600, was heißt das? |
-| Nicole | Vor Ort | ❌ | ❎ | ❎ | MC? (Komm.ni: eher nicht) | in DJH, Vorabend wahrscheinlich nicht |
+| Nicole | Vor Ort | ❌ | ❎ | ❎ | (Komm.ni: eher nicht) | in DJH, Vorabend wahrscheinlich nicht |
 | Oliver | ❓ | ❓ | ❓ | ❓ | --- | |
 | Sabrina | Online | ❌ | ❎ | ❎ | --- | Dienstliche Termin zwischenrein |
 | Sandra | Online | ❌ | ❎ | ❎ | --- | Tag 1 nur bis 14:30h|
