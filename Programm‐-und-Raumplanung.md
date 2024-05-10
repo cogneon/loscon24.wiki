@@ -41,13 +41,17 @@ Namensideen Breakouts: Gondor, Rohan, Auenland, Mordor (Nicht genommen: Personen
 | Wer | Wo | Tag 0 | Tag 1 | Tag 2 | Hauptrolle(n) | Bemerkung |
 | --- | --- | --- | --- | --- | --- | --- |
 | Anke | Vor Ort | ❌ | ❎ | ❎ | --- | |
+| Benedikt | Vor Ort | ❎ | ❎ | ❎ | Technik FOH | Teams |
 | Christian | Vor Ort | ❌ | ❎ | ❎ | --- | Übernachtet in Nürnberg |
-| Hans | Vor Ort | ❎ | ❎ | ❎ | --- | |
+| Frank | ❓ | ❓ | ❓ | ❓ | Koord. Einlass/Infodesk | |
+| Hans | Vor Ort | ❎ | ❎ | ❎ | Betr. Room Buddies | |
+| Magnus | ❓ | ❓ | ❓ | ❓ | Technik FOH | Kamera |
 | Manuel | Vor Ort | ❎ | ❎ | ❎ | --- | Kann beim Aufbau helfen |
-| Marcel | | ❎ | ❎ | ❎ | --- | mit Stefan und Ruben |
-| Martin | | ❎ | ❎ | ❌ | --- | Deadline 1530-1600, was heißt das? |
-| Nicole | | ❌ | ❎ | ❎ | --- | in DJH, Vorabend wahrscheinlich nicht |
+| Marcel | ❓ | ❎ | ❎ | ❎ | --- | mit Stefan und Ruben |
+| Martin | ❓ | ❎ | ❎ | ❌ | --- | Deadline 1530-1600, was heißt das? |
+| Nicole | ❓ | ❌ | ❎ | ❎ | --- | in DJH, Vorabend wahrscheinlich nicht |
+| Oliver | ❓ | ❓ | ❓ | ❓ | --- | |
 | Sabrina | Online | ❌ | ❎ | ❎ | --- | Dienstliche Termin zwischenrein |
 | Sandra | Online | ❌ | ❎ | ❎ | --- | Tag 1 nur bis 14:30h|
 | Simon | Vor Ort | ❎ | ❎ | ❎ | --- | --- |
-| | | ❌ | ❎ | ❎ | --- | |
+| Susann| ❓ | ❓ | ❓ | ❓ | --- | |
