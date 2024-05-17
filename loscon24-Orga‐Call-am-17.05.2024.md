@@ -3,6 +3,7 @@
    - Langer Tisch, der explizit als "Networking Tisch" kommuniziert war (ähnlich Chaospat:innen auf C3)
    - Closing "Keynote" am Ende eher nicht
    - In Auftakt-Session: "Was machst du hier? Warum bist du hier?" mit einer Person, die man nicht kennt (Impromptu, 1-2-4)
+   - "Linkedin zum Anfassen" von Christian
 - Fuckup Teams-Einwahllink kimooc24 ([Linkedin-Beitrag](https://www.linkedin.com/posts/simondueckert_ich-glaube-wir-haben-die-l%C3%B6sung-f%C3%BCr-das-activity-7196038360845467648-Q0SF?utm_source=share&utm_medium=member_desktop))
 - [Next Action Themen](https://github.com/cogneon/loscon24/issues?q=is%3Aopen+is%3Aissue+label%3A%22Next+Action%22) durchsprechen
 - Urlaub:
