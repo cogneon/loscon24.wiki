@@ -1,3 +1,26 @@
+# Microsoft Teams
+**Besprechungsoptionen:**
+- Wer kann den Wartebereich umgehen: Jeder
+- Personen, die sich einwählen, können die Lobby umgehen: Nein
+- Kopieren oder Weiterleiten von Besprechungschats deaktivieren: Nein
+- Warteraum aktivieren: Nein
+- Ende-zu-Ende-Verschlüsselung: Nein
+- Mikrofon für Teilnehmer zulassen: Ja
+- Kamera für Teilnehmer zulassen: Ja
+- CART-Beschriftungen bereitstellen: Nein
+- Besprechungschat: Ein
+- Fragen und Antworten (F&A): Nein
+- Reaktionen zulassen: Ja
+- Anwesenheitsbericht zulassen: Ja
+- Ankündigen, wenn Personen, die sich einwählen, hinzukommen oder gehen: Nein
+- Wählen Sie Mitorganisatoren aus: TBD!!!
+- Wer präsentieren kann: Jeder
+- Dolmetscher aktivieren: TBD!!!
+- Teilnehmernamen ausblenden: Nein
+- Automatisch Aufzeichnen und Transkribieren: Nein
+- Wer darf aufzeichnen: Organisatoren, Mitorganisatoren und Referenten
+- Copilot zulassen: Während und nach der Besprechung
+
 # Discord
 Struktur des Discord-Server der loscon23 (müssen wir aktualisieren, weil das Konzept 2024 anders ist):
 
