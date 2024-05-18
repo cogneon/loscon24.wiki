@@ -8,7 +8,7 @@
 - Mikrofon für Teilnehmer zulassen: Ja
 - Kamera für Teilnehmer zulassen: Ja
 - CART-Beschriftungen bereitstellen: Nein
-- Besprechungschat: Ein
+- Besprechungschat: Aus (läuft über Discord als 2nd Screen)
 - Fragen und Antworten (F&A): Nein
 - Reaktionen zulassen: Ja
 - Anwesenheitsbericht zulassen: Ja
