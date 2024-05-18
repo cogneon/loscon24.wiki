@@ -10,7 +10,7 @@
 1. [Infoseiten & Kommunikation](https://github.com/cogneon/loscon24/wiki/Infoseiten-und-Kommunikation) (ab 4.3.) - Übergeordneter Blick auf die loscon24 Infoseite, Bestückung der Social Media Kanäle Linkedin und Mastodon. Bekanntmachen der Veranstaltung, dafür sorgen, dass sich die richtigen Leute zum Event anmelden, Administration rund um Ticketkauf.
 1. [MOOC & Learning Circle](https://github.com/cogneon/loscon24/wiki/MOOC-&-Learning-Circle) - Begleitung des lernOS KI MOOCs, darüber werden die ersten Lerngruppen gebildet, Lerngruppen-Betreuung bei der Veranstaltung
 1. International & Übersetzung - Nicht-deutschsprachige Zielgruppe der loscon, Liveübersetzung einzelner Programmpunkte (Hauptsprache der Veranstaltung ist deutsch)
-1. Technik - Erstellung des Technik-Konzepts für die Veranstaltung (Plenum, Breakouts, Netzwerk, Toolset).
+1. [Technik](https://github.com/cogneon/loscon24/wiki/Technik) - Erstellung des Technik-Konzepts für die Veranstaltung (Plenum, Breakouts, Netzwerk, Toolset).
 1. Abendprogramm - hybrides Abendprogramm über das informelle Beisammensein hinaus.
 1. Welcome & Empfang - Community Management, um Leute in der Gemeinschaft und beim Empfang willkommen zu heißen und einen möglichst guten Start zu ermöglichen.
 1. Moderation - Haupt- und Zwischenmoderation bei Vorab-Webkonferen und an den beiden Veranstaltungstagen (vor Ort und Online).
