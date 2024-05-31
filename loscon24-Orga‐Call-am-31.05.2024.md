@@ -1,2 +1,6 @@
 # Themen
-1. ...
+1. Status
+   1. Teilnehmende vor Ort/online: 84/34 (von 120/120)
+   1. Einige müssen von vor Ort auf online wechseln -> Procedere?
+   1. Bis Mitte kommender Woche Programm v1 fertig, dann Promo, um vor Ort "ausverkauft" zu sein
+1. Offene [Tickets](https://github.com/cogneon/loscon24/issues) durchsprechen
