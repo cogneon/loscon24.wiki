@@ -36,8 +36,8 @@
 - 03.05.
 - 10.05.
 - 17.05.
-- 24.05.
-- 31.05.
+- 24.05. (Urlaub Simon)
+- [31.05.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-31.05.2024)
 - 07.06.
 - 14.06.
 - 21.06.
