@@ -71,4 +71,5 @@ Bitte postet diese Kurzbeschreibung in Discord im Kanal … Packt gern auch eure
 # Offene Punkte
 - Simon: bei Breakouts müssen sich ALLE Vor-Ort-Leute aus Teams auswählen
 - Simon: Stichwort "perfectly hybrid", wie bauen wir (eine kleine) Brücke zwischen Vor-Ort- und Online-Vernetzung?
+- Simon: wie binden wir die kimooc24 & loscon24 Map (Padlet) ein?
 
