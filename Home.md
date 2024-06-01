@@ -16,7 +16,7 @@
 1. Moderation - Haupt- und Zwischenmoderation bei Vorab-Webkonferen und an den beiden Veranstaltungstagen (vor Ort und Online).
 1. Room & Remote Buddies - Betreuung der Breakout-Räume, Unterstützung der Session/Assembly Owner für einen reibungslosen Ablauf der hybriden Sessions ("perfectly hybrid")
 1. Art & Deko - Visuelles & auditives Design der Veranstaltung, Materialien und Spots vor Ort (Poster, Sticker, Lego-Tisch, Licht, Musik etc.)
-1. Drehbuch - Ablaufplan für beide Tage der lernOS Convention mit Zeiten, Programmpunkten und Verantwortlichkeiten
+1. [Drehbuch](https://github.com/cogneon/loscon24/wiki/loscon24-Drehbuch) - Ablaufplan für beide Tage der lernOS Convention mit Zeiten, Programmpunkten und Verantwortlichkeiten
 
 # Orga-Calls des loscon24 Teams
 
