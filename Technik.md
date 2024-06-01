@@ -62,3 +62,11 @@ Struktur des Discord-Server der loscon23 (müssen wir aktualisieren, weil das Ko
 - ~~Orga-Team~~
 
 Hinweis Simon: habe mal nicht benötigte Kanäle ~~durchgestrichen~~ und neu benötigte Kanäle **fett** markiert. Erste Ebene sind Kategorien, zweite Kanäle.
+
+## WiFi Bühne, Breakouts
+- LTE Bandbreite (down/up): 300 Mbit/s / 50 Mbit/s
+- [Teams Bedarf](https://learn.microsoft.com/de-de/microsoftteams/prepare-network)
+   - Minimum: 150/200
+   - Empfohlen: 2500/2500
+   - Optimum: 4000/4000
+- Bedarf bei 5 Geräten: 20 Mbit/s / 20 Mbit/s (->Sicherheitsfaktor 2.5)
