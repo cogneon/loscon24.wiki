@@ -44,6 +44,8 @@ Struktur des Discord-Server der loscon23 (müssen wir aktualisieren, weil das Ko
 	- gondor
 	- mordor
 	- rohan
+- **Coworking** (hier sollen alle Kanäle anlegen können)
+        - **Coworking Space**
 - ~~Vernetzungsinseln / Networking Islands~~
 	- ~~losconCircle 01 - xx~~
 - ~~Minetest~~
