@@ -5,10 +5,10 @@ Session-Owner: Sandra, Anke
 # Ablauf (aus Word-Dokument kopiert)
 Loscon24 – Vernetzungs/Vorstellungszeit
 
-- Verfügbare Zeit: 45min?
-- Moderation vor Ort: Anke
-- Moderation online: 
-- Breakout-Steuerung: 
+- **Verfügbare Zeit:** 45min?
+- **Moderation vor Ort:** Anke
+- **Moderation online:** NN 
+- **Breakout-Steuerung:** NN
 
 
 ## Skalenfragen/Aufstellung (20min)
@@ -29,7 +29,7 @@ Online: Zettel vor Kamera halten = nein
 Offline: 0% - 100% Skala im Raum tapen
 Online: mit Zettel mehr oder weniger zuhalten
 
-**Speedspeaking (4min pro Runde – 25min)**
+## Speedspeaking (4min pro Runde – 25min)
 Offline: zwei Reihen gegenüber, zu zweit zu Frage austauschen, dann eine Person weiterrücken
 Online: 3x zufällige Breakouts (2er-Gruppen)
 
@@ -40,7 +40,7 @@ Frage 3 Frage mit Bezug zu den Impulsen, die vorher dran waren?
 Anschließend kurze Blitzlichter von Offliner:innen und Onliner:innen
 (Anke mit Mikrofon in der Burg, ggf. mit Online-Moderation im Wechsel)
 
-**Idee nach Lightning Talks (10min)**
+## Idee nach Lightning Talks (10min)
 Austauschrunden 3er-Gruppen (6min) oder 4-er-Gruppen (8min)
 Welchen Schlüsselbegriff habe ich mir aus den LTs mitgenommen?
 
