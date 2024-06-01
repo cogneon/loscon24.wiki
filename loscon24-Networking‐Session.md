@@ -1,3 +1,73 @@
 Die Networking Session findet an Tag 1 der loscon24 statt.
 
 Session-Owner: Sandra, Anke
+
+# Ablauf (aus Word-Dokument kopiert)
+Loscon24 – Vernetzungs/Vorstellungszeit
+
+Verfügbare Zeit: 45min?
+
+Moderation vor Ort: Anke
+Moderation online: 
+Breakout-Steuerung: 
+
+
+Skalenfragen/Aufstellung (20min)
+
+Wo kommst du her?
+Offline: Norden, Osten, Süden, Westen - im Raum aufstellen
+Online: mit Lineal oder ähnlichem anzeigen
+
+Wie oft warst du schon bei der loscon24? (Aktuell ist No. 8)
+Offline: Aufstellen
+Online: Finger hochhalten
+
+Hast du schon einmal in einem Learning Circle mitgemacht?
+Offline: aufstellen
+Online: Zettel vor Kamera halten = nein
+
+Wie gut kennst du dich mit KI aus?
+Offline: 0% - 100% Skala im Raum tapen
+Online: mit Zettel mehr oder weniger zuhalten
+
+Speedspeaking (4min pro Runde – 25min)
+Offline: zwei Reihen gegenüber, zu zweit zu Frage austauschen, dann eine Person weiterrücken
+Online: 3x zufällige Breakouts (2er-Gruppen)
+
+Frage 1 ggf. aus CheckIn-Generator
+Frage 2 
+Frage 3 Frage mit Bezug zu den Impulsen, die vorher dran waren?
+
+Anschließend kurze Blitzlichter von Offliner:innen und Onliner:innen
+(Anke mit Mikrofon in der Burg, ggf. mit Online-Moderation im Wechsel)
+
+***
+
+Idee nach Lightning Talks (10min)
+Austauschrunden 3er-Gruppen (6min) oder 4-er-Gruppen (8min)
+Welchen Schlüsselbegriff habe ich mir aus den LTs mitgenommen?
+
+Offline: Breakouts
+Online: selbständig
+
+Aufstellung zum Abschluss
+Ich nehme viele neue Gedanken mit. 
+0% - 100%
+
+Offline: Aufstellung
+Online: Chat oder Bild abdecken 
+
+
+Idee für asynchrone „Vorstellung“
+
+Kanal in Discord
+Jede Person promptet für sich mit den persönlichen 3 Hashtags:
+
+„Beschreibe auf humorvolle Weise mit maximal 15 Worten eine Person, die folgende Angabe zu sich gemacht hat. Die erste Angabe ist dabei der Vorname der Person. 
+Name, Hashtag1, Hashtag2, Hashtag3“
+
+Mein Beispiel:
+Sandra, Moderatorin mit ansteckendem Lachen, verbindet Menschen schneller als WLAN.
+
+Bitte postet diese Kurzbeschreibung in Discord im Kanal … Packt gern auch eure URL (Website, LinkedIn o.ä. dazu)
+
