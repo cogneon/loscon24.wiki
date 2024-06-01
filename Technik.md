@@ -39,11 +39,11 @@ Struktur des Discord-Server der loscon23 (müssen wir aktualisieren, weil das Ko
 	- ~~bühne-stage~~
 	- ~~translation (Stage)~~
 - Räume/Rooms
-        - eppeleinsaal
-	- auenland
-	- gondor
-	- mordor
-	- rohan
+   - eppeleinsaal
+   - auenland
+   - gondor
+   - mordor
+   - rohan
 - **Coworking** (hier sollen alle Kanäle anlegen können)
         - **Coworking Space**
 - ~~Vernetzungsinseln / Networking Islands~~
