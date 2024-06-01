@@ -22,6 +22,13 @@
 - Copilot zulassen: Während und nach der Besprechung
 
 # Discord
+Konfiguration des Discord-Servers:
+
+| Kategorie | Kanal | Bemerkung |
+| --- | --- | --- |
+| Allgemein / General | | |
+| | Lobby | |
+
 Struktur des Discord-Server der loscon23 (müssen wir aktualisieren, weil das Konzept 2024 anders ist):
 
 - Allgemein / General
