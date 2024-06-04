@@ -30,6 +30,8 @@ Offline: 0% - 100% Skala im Raum tapen
 Online: mit Zettel mehr oder weniger zuhalten
 
 ## Speedspeaking (4min pro Runde – 25min)
+Benedikt: Ton von Teams für den Programmpunkt im Raum ausstellen
+
 Offline: zwei Reihen gegenüber, zu zweit zu Frage austauschen, dann eine Person weiterrücken
 Online: 3x zufällige Breakouts (2er-Gruppen)
 
