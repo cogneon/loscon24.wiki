@@ -46,7 +46,7 @@ Anschließend kurze Blitzlichter von Offliner:innen und Onliner:innen
 Abschluss: Map/Padlet zeigen + Cliffhanger RFID-Badges (Simon)
 
 ## Idee nach Lightning Talks (10min)
-**17:55-18:00 Uhr (noch in Teams):** Letzter LT-Slot: Mentimeter (mit neue Gedanken 0-100%, was nehme ich mit Word Cloud)
+**17:55-18:00 Uhr (noch in Teams):** Letzter LT-Slot: Mentimeter (mit neue Gedanken 0-100%, was nehme ich mit Word Cloud) (Benedikt spielt Menti ein)
 
 Austauschrunden 3er-Gruppen (6min) oder 4-er-Gruppen (8min)
 Welchen Schlüsselbegriff habe ich mir aus den LTs mitgenommen?
