@@ -43,6 +43,8 @@ Frage 3 Frage mit Bezug zu den Impulsen, die vorher dran waren?
 Anschließend kurze Blitzlichter von Offliner:innen und Onliner:innen
 (Anke mit Mikrofon in der Burg, ggf. mit Online-Moderation im Wechsel)
 
+Abschluss: Map/Padlet zeigen + Cliffhanger RFID-Badges (Simon)
+
 ## Idee nach Lightning Talks (10min)
 Austauschrunden 3er-Gruppen (6min) oder 4-er-Gruppen (8min)
 Welchen Schlüsselbegriff habe ich mir aus den LTs mitgenommen?
