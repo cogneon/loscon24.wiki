@@ -8,7 +8,7 @@ Loscon24 – Vernetzungs/Vorstellungszeit
 - **Verfügbare Zeit:** 45min?
 - **Moderation vor Ort:** Anke
 - **Moderation online:** NN (ToDo: Nicole oder Sabrina fragen)
-- **Breakout-Steuerung:** Benedikt
+- **Breakout-Steuerung:** Benedikt (ggf. Moderation online zu "Co-Organizer" machen)
 
 
 ## Skalenfragen/Aufstellung (20min)
@@ -30,10 +30,10 @@ Offline: 0% - 100% Skala im Raum tapen
 Online: mit Zettel mehr oder weniger zuhalten
 
 ## Speedspeaking (4min pro Runde – 25min)
-Benedikt: Ton von Teams für den Programmpunkt im Raum ausstellen
+Benedikt: Ton von Teams für den Programmpunkt im Raum ausstellen, Benedikt muss online hören und mit online sprechen können
 
 Offline: zwei Reihen gegenüber, zu zweit zu Frage austauschen, dann eine Person weiterrücken
-Online: 3x zufällige Breakouts (2er-Gruppen)
+Online: 1x zufällige Breakouts (4er-Gruppen)
 
 Frage 1 ggf. aus CheckIn-Generator
 Frage 2 
