@@ -46,11 +46,15 @@ Anschließend kurze Blitzlichter von Offliner:innen und Onliner:innen
 Abschluss: Map/Padlet zeigen + Cliffhanger RFID-Badges (Simon)
 
 ## Idee nach Lightning Talks (10min)
+**17:55-18:00 Uhr (noch in Teams):** Letzter LT-Slot: Mentimeter (mit neue Gedanken 0-100%, was nehme ich mit Word Cloud)
+
 Austauschrunden 3er-Gruppen (6min) oder 4-er-Gruppen (8min)
 Welchen Schlüsselbegriff habe ich mir aus den LTs mitgenommen?
 
-Offline: Breakouts
-Online: selbständig
+**Ab 18:00 Uhr:**
+Offline: Breakouts an Tischen
+Online: selbständig in Discord an virtuellen Tischen
+Hybrid: Leute vor Ort, die sich in Discord einwählen
 
 Aufstellung zum Abschluss
 Ich nehme viele neue Gedanken mit. 
