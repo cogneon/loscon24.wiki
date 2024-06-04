@@ -8,7 +8,7 @@ Loscon24 – Vernetzungs/Vorstellungszeit
 - **Verfügbare Zeit:** 45min?
 - **Moderation vor Ort:** Anke
 - **Moderation online:** NN (ToDo: Nicole oder Sabrina fragen)
-- **Breakout-Steuerung:** NN
+- **Breakout-Steuerung:** Benedikt
 
 
 ## Skalenfragen/Aufstellung (20min)
