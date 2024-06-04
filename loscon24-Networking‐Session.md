@@ -39,6 +39,7 @@ Frage 1 ggf. aus CheckIn-Generator
 Frage 2 
 Frage 3 Frage mit Bezug zu den Impulsen, die vorher dran waren?
 
+# Blitzlich (10 Minuten)
 Anschließend kurze Blitzlichter von Offliner:innen und Onliner:innen
 (Anke mit Mikrofon in der Burg, ggf. mit Online-Moderation im Wechsel)
 
