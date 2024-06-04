@@ -33,7 +33,7 @@ Online: mit Zettel mehr oder weniger zuhalten
 Benedikt: Ton von Teams für den Programmpunkt im Raum ausstellen, Benedikt muss online hören und mit online sprechen können
 
 Offline: zwei Reihen gegenüber, zu zweit zu Frage austauschen, dann eine Person weiterrücken
-Online: 1x zufällige Breakouts (4er-Gruppen)
+Online: 1x zufällige Breakouts (4er-Gruppen), kompletter Zeitraum
 
 Frage 1 ggf. aus CheckIn-Generator
 Frage 2 
