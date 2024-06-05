@@ -60,7 +60,9 @@ Welchen Schlüsselbegriff habe ich mir aus den LTs mitgenommen?
 Aufforderung sich zu den beiden Mentimeter-Fragen direkt mit jemandem auszutauschen (Anke)
 
 Offline: Breakouts an Tischen
+
 Online: selbständig in Discord an virtuellen Tischen
+
 Hybrid: Leute vor Ort, die sich in Discord einwählen
 
 
