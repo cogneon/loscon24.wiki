@@ -17,6 +17,10 @@ Loscon24 – Vernetzungs/Vorstellungszeit
 Offline: Norden, Osten, Süden, Westen - im Raum aufstellen
 Online: mit Lineal oder ähnlichem anzeigen
 
+**Warst du beim kimooc24 dabei?**
+Offline: ja/nein aufstellen
+Online: Zettel vor Kamera (nein)
+
 **Wie oft warst du schon bei der loscon24? (Aktuell ist No. 8)**
 Offline: Aufstellen
 Online: Finger hochhalten
@@ -35,12 +39,12 @@ Benedikt: Ton von Teams für den Programmpunkt im Raum ausstellen, Benedikt muss
 Offline: zwei Reihen gegenüber, zu zweit zu Frage austauschen, dann eine Person weiterrücken
 Online: 1x zufällige Breakouts (4er-Gruppen), kompletter Zeitraum
 
-Frage 1 ggf. aus CheckIn-Generator
-Frage 2 
-Frage 3 Frage mit Bezug zu den Impulsen, die vorher dran waren?
+Frage 1 Was führt dich zur loscon24? Warum bist du heute hier?
+Frage 2 Welche App ist aktuell deine Lieblings-App auf deinem Handy? (nicht welche nutzt du am häufigsten)
+Frage 3 Wenn der bekannte KI-Gandalf dir eine KI-Anwendung schenken würde - seine Zauberkraft macht alles möglich - welche Anwendung wünscht du dir für deinen Alltag?
 
 ## Blitzlicht (10 Minuten)
-Anschließend kurze Blitzlichter von Offliner:innen und Onliner:innen
+Anschließend kurze Blitzlichter zu Wunsch-Anwendungen von Offliner:innen und Onliner:innen
 (Anke mit Mikrofon in der Burg, ggf. mit Online-Moderation im Wechsel)
 
 Abschluss: Map/Padlet zeigen + Cliffhanger RFID-Badges (Simon)
@@ -48,10 +52,10 @@ Abschluss: Map/Padlet zeigen + Cliffhanger RFID-Badges (Simon)
 ## Idee nach Lightning Talks (10min)
 **17:55-18:00 Uhr (noch in Teams):** Letzter LT-Slot: Mentimeter (mit neue Gedanken 0-100%, was nehme ich mit Word Cloud) (Benedikt spielt Menti ein)
 
-Austauschrunden 3er-Gruppen (6min) oder 4-er-Gruppen (8min)
 Welchen Schlüsselbegriff habe ich mir aus den LTs mitgenommen?
 
 **Ab 18:00 Uhr:**
+Aufforderung sich zu den beiden Mentimeter-Fragen direkt mit jemandem auszutauschen (Anke)
 Offline: Breakouts an Tischen
 Online: selbständig in Discord an virtuellen Tischen
 Hybrid: Leute vor Ort, die sich in Discord einwählen
