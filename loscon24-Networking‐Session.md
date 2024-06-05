@@ -81,7 +81,8 @@ Sandra, Moderatorin mit ansteckendem Lachen, verbindet Menschen schneller als WL
 
 Bitte postet diese Kurzbeschreibung in Discord im Kanal … Packt gern auch eure URL (Website, LinkedIn o.ä. dazu)
 
-# Offene Punkte
+# Offene Punkte 
+Sind geklärt, oder?
 - Simon: bei Breakouts müssen sich ALLE Vor-Ort-Leute aus Teams auswählen
 - Simon: Stichwort "perfectly hybrid", wie bauen wir (eine kleine) Brücke zwischen Vor-Ort- und Online-Vernetzung?
 - Simon: wie binden wir die kimooc24 & loscon24 Map (Padlet) ein?
