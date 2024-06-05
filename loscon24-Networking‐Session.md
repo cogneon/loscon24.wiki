@@ -58,16 +58,12 @@ Welchen Schlüsselbegriff habe ich mir aus den LTs mitgenommen?
 
 **Ab 18:00 Uhr:**
 Aufforderung sich zu den beiden Mentimeter-Fragen direkt mit jemandem auszutauschen (Anke)
+
 Offline: Breakouts an Tischen
 Online: selbständig in Discord an virtuellen Tischen
 Hybrid: Leute vor Ort, die sich in Discord einwählen
 
-Aufstellung zum Abschluss
-Ich nehme viele neue Gedanken mit. 
-0% - 100%
 
-Offline: Aufstellung
-Online: Chat oder Bild abdecken 
 
 
 **Idee für asynchrone „Vorstellung“**
