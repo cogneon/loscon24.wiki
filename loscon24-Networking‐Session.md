@@ -40,7 +40,9 @@ Offline: zwei Reihen gegenüber, zu zweit zu Frage austauschen, dann eine Person
 Online: 1x zufällige Breakouts (4er-Gruppen), kompletter Zeitraum
 
 Frage 1 Was führt dich zur loscon24? Warum bist du heute hier?
+
 Frage 2 Welche App ist aktuell deine Lieblings-App auf deinem Handy? (nicht welche nutzt du am häufigsten)
+
 Frage 3 Wenn der bekannte KI-Gandalf dir eine KI-Anwendung schenken würde - seine Zauberkraft macht alles möglich - welche Anwendung wünscht du dir für deinen Alltag?
 
 ## Blitzlicht (10 Minuten)
