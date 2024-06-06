@@ -6,12 +6,29 @@ Gesamt-Verantwortlich: Hans
 tbd.
 
 # Tag 1
+Programm: https://pretalx.com/loscon24/schedule/
+
 | Wann | Was | Wer | Bemerkung |
 | --- | --- | --- | --- |
 | 08:00 | Orga-Team trifft sich |||
-|||||
+|09:00 | Infodesk öffnet für Coworking | Frank ||
+| 11:45 | Mittagessen || Restaurant Jugendherberge |
+| 12:30 | Teams-Meeting eröffnen || T-15-Ablauf definieren |
+|13:00 | Eröffnung der loscon | Moderation: Christian, Viktoria ||
+| 14:30 | Ende Impulsvorträge || In Teams bleiben? |
+| 15:00 | Beginn Networking Session | Anke ||
+| 16:00 | Ende Networking Session || In Teams bleiben? |
+|17:00 | Beginn Lightning Talks | Simon ||
+| 18:00 | Ende Lightning Talks || Danach Vernetzungsaktion? |
+| Bis 18:00 | Anlieferung Buffet || Metzgerei Meyer |
+| 18:15 | Beginn Abendessen |||
+| 20:00 | Beginn Prompting Battle |||
+| 21:30 | Ende Prompting Battle |||
+| 22:00 | Ende Tag 1 || Nachtruhe Jugendherberge, alle müssen raus |
 
 # Tag 2
+Programm: https://pretalx.com/loscon24/schedule/#2024-07-03
+
 tbd.
 
 # Siehe auch
