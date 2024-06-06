@@ -5,7 +5,7 @@ Gesamt-Verantwortlich: Hans
 # Vorab
 | Wann | Was | Wer | Bemerkung |
 | --- | --- | --- | --- |
-| Ab 18.06. | Abholung Werbemitte nuedigital möglich | Simon ||
+| Ab 26.06. | Abholung Werbemitte nuedigital | Simon | OM7, Obermaierstr. 7, Nürnberg, zw. 10-14h |
 
 # Tag 0 - Aufbau
 | Wann | Was | Wer | Bemerkung |
