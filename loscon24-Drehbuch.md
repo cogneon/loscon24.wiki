@@ -3,7 +3,15 @@ Diese Seite ist die Referenz für den Ablauf der lernOS Convention 2024.
 Gesamt-Verantwortlich: Hans
 
 # Tag 0 - Aufbau
-tbd.
+| Wann | Was | Wer | Bemerkung |
+| --- | --- | --- | --- |
+| 09:00 | Transporter abholen | Simon| Carl&Carla |
+| ab 11:00 | Eintreffen Orga-Team in der Akademie |||
+| 12:00 Mittagessen ||||
+| 13:00 | Transporter verladen |||
+| ab 14:00 | Aufbau Burg |||
+| 18:00 | Ende Aufbau Burg |||
+| 19:00 | Abendveranstaltung || Opening nuedigital, [Anmeldung notwendig](https://www.eventbrite.de/e/nurnberg-digital-festival-2024-opening-registrierung-869127813687?aff=ebdssbdestsearch) |
 
 # Tag 1
 Programm: https://pretalx.com/loscon24/schedule/
@@ -45,6 +53,11 @@ Programm: https://pretalx.com/loscon24/schedule/#2024-07-03
 | 15:00 | Ende Sessionrunde 1 |||
 | 15:15 | Beginn Abschlussrunde | Moderation: tbd. ||
 | 16:00 | Tag 2 Ende |||
+
+## Post mortem
+| Wann | Was | Wer | Bemerkung |
+| --- | --- | --- | --- |
+| 4.7., 08:30 | Transporter abgeben | Simon ||
 
 # Siehe auch
 * Ablauf [Networking-Session](https://github.com/cogneon/loscon24/wiki/loscon24-Networking%E2%80%90Session) (Sandra, Anke)
