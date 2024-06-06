@@ -46,7 +46,7 @@ Namensideen Breakouts: Gondor, Rohan, Auenland, Mordor (Nicht genommen: Personen
 | Frank | ❓ | ❓ | ❓ | ❓ | Koord. Einlass/Infodesk | |
 | Hans | Vor Ort | ❎ | ❎ | ❎ | MC, Betr. Room Buddies | |
 | Manuel | Vor Ort | ❎ | ❎ | ❎ | --- | Kann beim Aufbau helfen |
-| Marcel | ❓ | ❎ | ❎ | ❎ | --- | mit Stefan und Ruben |
+| Marcel | Vor Ort | ❎ | ❎ | ❎ | --- | mit Stefan und Ruben |
 | Martin | ❓ | ❎ | ❎ | ❌ | --- | Deadline 1530-1600, was heißt das? |
 | Nicole | Vor Ort | ❌ | ❎ | ❎ |  | in DJH, Vorabend wahrscheinlich nicht |
 | Oliver | Vor Ort | ❎ | ❎ | ❎ | --- | Tag 0 abends |
