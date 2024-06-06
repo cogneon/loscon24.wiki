@@ -28,8 +28,23 @@ Programm: https://pretalx.com/loscon24/schedule/
 
 # Tag 2
 Programm: https://pretalx.com/loscon24/schedule/#2024-07-03
-
-tbd.
+| Wann | Was | Wer | Bemerkung |
+| --- | --- | --- | --- |
+| 08:00 |Orga-Team trifft sich |||
+| 08:30 | Infodesk öffnet | Frank ||
+| 09:00 | Eröffnung Tag 2 | Moderation: tbd. | Begrüßung, Session-Pitch (pretalx), Session-Vorstellung |
+| 09:45 | Ende Eröffnung |||
+| 10:00 | Sessionrunde 1 |||
+| 10:45 | Ende Sessionrunde 1 |||
+| 11:00 | Sessionrunde 2 |||
+| 11:45 | Ende Sessionrunde 2 |||
+| 11:45 | Mittagspause || Restaurant Jugendherberge |
+| 13:15 | Sessionrunde 2 |||
+| 14:00 | Ende Sessionrunde 2 |||
+| 14:15 | Sessionrunde 1 |||
+| 15:00 | Ende Sessionrunde 1 |||
+| 15:15 | Beginn Abschlussrunde | Moderation: tbd. ||
+| 16:00 | Tag 2 Ende |||
 
 # Siehe auch
 * Ablauf [Networking-Session](https://github.com/cogneon/loscon24/wiki/loscon24-Networking%E2%80%90Session) (Sandra, Anke)
