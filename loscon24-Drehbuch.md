@@ -24,7 +24,7 @@ Programm: https://pretalx.com/loscon24/schedule/
 | Wann | Was | Wer | Bemerkung |
 | --- | --- | --- | --- |
 | 08:00 | Orga-Team trifft sich |||
-|09:00 | Infodesk öffnet für Coworking | Frank ||
+|09:00 | Infodesk öffnet für Coworking | Frank | Ausgabe Essensmarken, mit Burg klären |
 | 11:45 | Mittagessen || Restaurant Jugendherberge |
 | 12:30 | Teams-Meeting eröffnen || T-15-Ablauf definieren |
 |13:00 | Eröffnung der loscon | Moderation: Christian, Viktoria ||
