@@ -45,7 +45,6 @@ Namensideen Breakouts: Gondor, Rohan, Auenland, Mordor (Nicht genommen: Personen
 | Christian | Vor Ort | ❌ | ❎ | ❎ | --- | Übernachtet in Nürnberg |
 | Frank | ❓ | ❓ | ❓ | ❓ | Koord. Einlass/Infodesk | |
 | Hans | Vor Ort | ❎ | ❎ | ❎ | MC, Betr. Room Buddies | |
-| Magnus | ❓ | ❓ | ❓ | ❓ | Technik FOH | Kamera |
 | Manuel | Vor Ort | ❎ | ❎ | ❎ | --- | Kann beim Aufbau helfen |
 | Marcel | ❓ | ❎ | ❎ | ❎ | --- | mit Stefan und Ruben |
 | Martin | ❓ | ❎ | ❎ | ❌ | --- | Deadline 1530-1600, was heißt das? |
