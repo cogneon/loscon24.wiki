@@ -2,11 +2,16 @@ Diese Seite ist die Referenz für den Ablauf der lernOS Convention 2024.
 
 Gesamt-Verantwortlich: Hans
 
+# Vorab
+| Wann | Was | Wer | Bemerkung |
+| --- | --- | --- | --- |
+| Ab 18.06. | Abholung Werbemitte nuedigital möglich | Simon ||
+
 # Tag 0 - Aufbau
 | Wann | Was | Wer | Bemerkung |
 | --- | --- | --- | --- |
 | 09:00 | Transporter abholen | Simon| Carl&Carla |
-| ab 11:00 | Eintreffen Orga-Team in der Akademie |||
+| ab 11:00 | Eintreffen Orga-Team in der Akademie || [Anreiseinfos](https://cogneon.de/kontakt) |
 | 12:00 Mittagessen ||||
 | 13:00 | Transporter verladen |||
 | ab 14:00 | Aufbau Burg |||
