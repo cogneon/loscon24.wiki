@@ -6,11 +6,11 @@
    - Impulsvorträge
    - Lightning Talks (bisher keine Einreichungen aus dem kimooc24??? Ab Montag Öffnung für alle Teilnehmer:innen)
    - [lernOS Smart Card](https://loscon.lernos.org/de/smartcard/) (Namensschild->noch nicht beschreibbar, Anbieter kontaktiert, Aufkleber beschafft)
-   - [Networking Session](https://github.com/cogneon/loscon24/wiki/loscon24-Networking%E2%80%90Session) (Beschreibung im Programm, wer macht Moderation online: Nicole/Sabrina fragen)
    - EventNet (WiFi, Problem mit Bandbreite->Routerwechsel)
    - Einlassgeräte (1 iPod aktualisiert, 1 funktioniert nicht, Voraussetzung pretixScan App) -> Wann brauchen wir wie viele Leute -> Drehbuch
    - Versand der Goodie Bags: 24.06.
    - Check der [Anwesenheitsliste](https://github.com/cogneon/loscon24/wiki/Programm%E2%80%90-und-Raumplanung#wer-ist-wann-da)
+- [Networking Session](https://github.com/cogneon/loscon24/wiki/loscon24-Networking%E2%80%90Session) (Beschreibung im Programm, wer macht Moderation online: Nicole/Sabrina fragen)
 - Kommunikation: ab jetzt auf loscon24 fokussieren (Programm & Features)
 - [Drehbuch](https://github.com/cogneon/loscon24/wiki/loscon24-Drehbuch) durchsprechen
 - Stückliste durchsprechen
