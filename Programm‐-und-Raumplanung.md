@@ -43,7 +43,7 @@ Namensideen Breakouts: Gondor, Rohan, Auenland, Mordor (Nicht genommen: Personen
 | Anke | Vor Ort | ❌ | ❎ | ❎ | --- | |
 | Benedikt | Vor Ort | ❎ | ❎ | ❎ | Technik FOH | Teams |
 | Christian | Vor Ort | ❌ | ❎ | ❎ | --- | Übernachtet in Nürnberg |
-| Frank | ❓ | ❓ | ❓ | ❓ | Koord. Einlass/Infodesk | |
+| Frank | Vor Ort | ❎ | ❎ | ❎ | Koord. Einlass/Infodesk | |
 | Hans | Vor Ort | ❎ | ❎ | ❎ | MC, Betr. Room Buddies | |
 | Manuel | Vor Ort | ❎ | ❎ | ❎ | --- | Kann beim Aufbau helfen |
 | Marcel | Vor Ort | ❎ | ❎ | ❎ | --- | mit Stefan und Ruben |
