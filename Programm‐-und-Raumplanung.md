@@ -53,7 +53,7 @@ Namensideen Breakouts: Gondor, Rohan, Auenland, Mordor (Nicht genommen: Personen
 | Sabrina | Online | ❌ | ❎ | ❎ | --- | Dienstliche Termin zwischenrein |
 | Sandra | Online | ❌ | ❎ | ❎ | --- | Tag 1 nur bis 14:30h|
 | Simon | Vor Ort | ❎ | ❎ | ❎ | --- | --- |
-| Susann| ❓ | ❓ | ❓ | ❓ | --- | |
+| Susann| Online | ❌ | ❎ | ❎ | --- | |
 
 # Ablaufplan
 ## Tag 0 (01.07.)
