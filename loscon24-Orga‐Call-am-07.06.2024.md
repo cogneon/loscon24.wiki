@@ -8,6 +8,7 @@
    - [lernOS Smart Card](https://loscon.lernos.org/de/smartcard/) (Namensschild->noch nicht beschreibbar, Anbieter kontaktiert, Aufkleber beschafft)
    - EventNet (WiFi, Problem mit Bandbreite->Routerwechsel)
    - Einlassgeräte (1 iPod aktualisiert, 1 funktioniert nicht, Voraussetzung pretixScan App) -> Wann brauchen wir wie viele Leute -> Drehbuch
+   - Versand der Goodie Bags: 24.06.
    - Check der [Anwesenheitsliste](https://github.com/cogneon/loscon24/wiki/Programm%E2%80%90-und-Raumplanung#wer-ist-wann-da)
 - Kommunikation: ab jetzt auf loscon24 fokussieren (Programm & Features)
 - [Drehbuch](https://github.com/cogneon/loscon24/wiki/loscon24-Drehbuch) durchsprechen
