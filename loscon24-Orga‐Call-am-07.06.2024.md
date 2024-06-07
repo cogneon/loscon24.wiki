@@ -5,10 +5,10 @@
    - Dieses Mal KEINE Englische Übersetzung (Grund: technisch noch nicht gelöst und zu wenig Ressource in den nächsten Wochen, ggf. Nach-Synchronisation)
    - Impulsvorträge
    - Lightning Talks (bisher keine Einreichungen aus dem kimooc24??? Ab Montag Öffnung für alle Teilnehmer:innen)
-   - lernOS Smart Card (Namensschild->noch nicht beschreibbar, Anbieter kontaktiert, Aufkleber beschafft)
+   - [lernOS Smart Card](https://loscon.lernos.org/de/smartcard/) (Namensschild->noch nicht beschreibbar, Anbieter kontaktiert, Aufkleber beschafft)
    - EventNet (WiFi, Problem mit Bandbreite->Routerwechsel)
-   - Einlassgeräte (1 iPod aktualisiert, 1 funktioniert nicht)
+   - Einlassgeräte (1 iPod aktualisiert, 1 funktioniert nicht, Voraussetzung pretixScan App) -> Wann brauchen wir wie viele Leute -> Drehbuch
    - Check der [Anwesenheitsliste](https://github.com/cogneon/loscon24/wiki/Programm%E2%80%90-und-Raumplanung#wer-ist-wann-da)
 - Kommunikation: ab jetzt auf loscon24 fokussieren (Programm & Features)
-- Ablaufplan durchsprechen
+- [Drehbuch](https://github.com/cogneon/loscon24/wiki/loscon24-Drehbuch) durchsprechen
 - Stückliste durchsprechen
