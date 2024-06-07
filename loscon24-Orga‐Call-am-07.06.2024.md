@@ -2,7 +2,7 @@
 - Status
    - Anmeldungen (von 120/120): 96/37
    - [Merch](https://loscon.lernos.org/de/merch/) bitte selber bestellen und Rechnung mit Bankverbindung oder Paypal mir schicken
-   - Keine Englische Übersetzung (Grund: technisch noch nicht gelöst und zu wenig Ressource in den nächsten Wochen, ggf. Nach-Synchronisation)
+   - Dieses Mal KEINE Englische Übersetzung (Grund: technisch noch nicht gelöst und zu wenig Ressource in den nächsten Wochen, ggf. Nach-Synchronisation)
    - Impulsvorträge
    - Lightning Talks (bisher keine Einreichungen aus dem kimooc24??? Ab Montag Öffnung für alle Teilnehmer:innen)
    - lernOS Smart Card (Namensschild->noch nicht beschreibbar, Anbieter kontaktiert, Aufkleber beschafft)
