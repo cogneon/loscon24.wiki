@@ -32,8 +32,8 @@ Konfiguration des Discord-Servers:
 Struktur des Discord-Server der loscon23 (müssen wir aktualisieren, weil das Konzept 2024 anders ist):
 
 - Allgemein / General
-	- erste schritte
 	- lobby
+	- erste schritte
 	- suche-biete
 	- programm
 	- lost-and-found
