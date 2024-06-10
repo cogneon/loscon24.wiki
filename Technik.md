@@ -45,6 +45,8 @@ Konfiguration des Discord-Servers:
 | | podcast-tisch | |
 | **Coworking & Colearning** | | hier sollen alle Kanäle anlegen können, Einführungskanal, Burggarten |
 | **Social Media** | | Videos von Youtube und [RSS-Feed #loscon24 von Mastodon](https://colearn.social/tags/loscon24.rss) |
+| | mastodon | |
+| | youtube | |
 | **Orga-Team** | | Nur für Orga-Team sichtbar |
 
 ## WiFi Bühne, Breakouts
