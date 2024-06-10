@@ -52,6 +52,7 @@ Struktur des Discord-Server der loscon23 (müssen wir aktualisieren, weil das Ko
    - gondor
    - mordor
    - rohan
+   - podcast-tisch
 - **Coworking** (hier sollen alle Kanäle anlegen können)
         - **Coworking Space**
         - Hier sollen sich Leute Kanäle anlegen können (am Freitag im Orga-Call testen)
