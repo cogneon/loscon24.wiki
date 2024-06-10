@@ -26,39 +26,25 @@ Konfiguration des Discord-Servers:
 
 | Kategorie | Kanal | Bemerkung |
 | --- | --- | --- |
-| Willkommen / Welcome | | |
+| **Willkommen / Welcome** | | |
 | | lobby | |
 | | erste-schritte | |
 | | vorstellungsrunde | |
-| Allgemein / General | | |
+| **Allgemein / General** | | |
 | | programm | |
 | | infodesk | |
 | | suche-biete | |
 | | lost-and-found | |
 | | impressionen | |
-
-Struktur des Discord-Server der loscon23 (müssen wir aktualisieren, weil das Konzept 2024 anders ist):
-
-- ~~Eppeleinsaal Bühne/Stage~~
-	- ~~bühne-stage~~
-	- ~~translation (Stage)~~
-- Räume/Rooms
-   - eppeleinsaal
-   - auenland
-   - gondor
-   - mordor
-   - rohan
-   - podcast-tisch
-- **Coworking** (hier sollen alle Kanäle anlegen können)
-        - **Coworking Space**
-        - Hier sollen sich Leute Kanäle anlegen können (am Freitag im Orga-Call testen)
-- ~~Vernetzungsinseln / Networking Islands~~
-	- ~~losconCircle 01 - xx~~
-- ~~Minetest~~
-	- ~~crafter-lounge~~
-	- ~~minetest-lernpfad~~
-	- ~~oberwelt (voice)~~
-- Orga
+| **Räume / Rooms** | | |
+| | eppeleinsaal | |
+| | auenland | |
+| | gondor | |
+| | mordor | |
+| | rohan | |
+| | podcast-tisch | |
+| **Coworking & Colearning** | | hier sollen alle Kanäle anlegen können, Einführungskanal, Burggarten |
+| **Orga-Team** | | |
 
 Hinweis Simon: habe mal nicht benötigte Kanäle ~~durchgestrichen~~ und neu benötigte Kanäle **fett** markiert. Erste Ebene sind Kategorien, zweite Kanäle.
 
