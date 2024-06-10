@@ -40,6 +40,7 @@ Struktur des Discord-Server der loscon23 (müssen wir aktualisieren, weil das Ko
 	- ~~loscon23-challenge~~
 	- infodesk
 	- impressionen
+        - vorstellungsrunde
 	- ~~hackathon~~
 	- ~~hackathon (Voice)~~
 	- ~~burggarten (voice)~~
