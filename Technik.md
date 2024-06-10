@@ -26,24 +26,19 @@ Konfiguration des Discord-Servers:
 
 | Kategorie | Kanal | Bemerkung |
 | --- | --- | --- |
+| Willkommen / Welcome | | |
+| | lobby | |
+| | erste-schritte | |
+| | vorstellungsrunde | |
 | Allgemein / General | | |
-| | Lobby | |
+| | programm | |
+| | infodesk | |
+| | suche-biete | |
+| | lost-and-found | |
+| | impressionen | |
 
 Struktur des Discord-Server der loscon23 (müssen wir aktualisieren, weil das Konzept 2024 anders ist):
 
-- Allgemein / General
-	- lobby
-	- erste schritte
-	- suche-biete
-	- programm
-	- lost-and-found
-	- ~~loscon23-challenge~~
-	- infodesk
-	- impressionen
-        - vorstellungsrunde
-	- ~~hackathon~~
-	- ~~hackathon (Voice)~~
-	- ~~burggarten (voice)~~
 - ~~Eppeleinsaal Bühne/Stage~~
 	- ~~bühne-stage~~
 	- ~~translation (Stage)~~
@@ -63,7 +58,7 @@ Struktur des Discord-Server der loscon23 (müssen wir aktualisieren, weil das Ko
 	- ~~crafter-lounge~~
 	- ~~minetest-lernpfad~~
 	- ~~oberwelt (voice)~~
-- ~~Orga-Team~~
+- Orga
 
 Hinweis Simon: habe mal nicht benötigte Kanäle ~~durchgestrichen~~ und neu benötigte Kanäle **fett** markiert. Erste Ebene sind Kategorien, zweite Kanäle.
 
