@@ -44,9 +44,7 @@ Konfiguration des Discord-Servers:
 | | rohan | |
 | | podcast-tisch | |
 | **Coworking & Colearning** | | hier sollen alle Kanäle anlegen können, Einführungskanal, Burggarten |
-| **Orga-Team** | | |
-
-Hinweis Simon: habe mal nicht benötigte Kanäle ~~durchgestrichen~~ und neu benötigte Kanäle **fett** markiert. Erste Ebene sind Kategorien, zweite Kanäle.
+| **Orga-Team** | | Nur für Orga-Team sichtbar |
 
 ## WiFi Bühne, Breakouts
 - LTE Bandbreite (down/up): 300 Mbit/s / 50 Mbit/s
