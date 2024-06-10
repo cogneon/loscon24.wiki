@@ -40,7 +40,7 @@
 - 24.05. (Urlaub Simon)
 - [31.05.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-31.05.2024)
 - [07.06.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-07.06.2024)
-- 14.06.
+- [14.06.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-14.06.2024)
 - 21.06.
 - 28.06.
 - 01.07. - Einsatzbesprechung (Nachmittags)
