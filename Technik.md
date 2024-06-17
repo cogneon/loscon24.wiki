@@ -49,10 +49,16 @@ Konfiguration des Discord-Servers:
 | | youtube | |
 | **Orga-Team** | | Nur für Orga-Team sichtbar |
 
-## WiFi Bühne, Breakouts
+## Front of Hall (FOH), Bühne, Event WiFi
+
+
+Überschlag Bandbreitenbedarf für Event WiFi:
 - LTE Bandbreite (down/up): 300 Mbit/s / 50 Mbit/s
 - [Teams Bedarf](https://learn.microsoft.com/de-de/microsoftteams/prepare-network)
    - Minimum: 150/200
    - Empfohlen: 2500/2500
    - Optimum: 4000/4000
 - Bedarf bei 5 Geräten: 20 Mbit/s / 20 Mbit/s (->Sicherheitsfaktor 2.5)
+
+## Breakouts
+- 4x HMK
