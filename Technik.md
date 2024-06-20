@@ -47,7 +47,7 @@ Konfiguration des Discord-Servers:
 | **Social Media** | | Videos von Youtube und [RSS-Feed #loscon24 von Mastodon](https://colearn.social/tags/loscon24.rss) |
 | | mastodon | |
 | | youtube | |
-| **Orga-Team** | | Nur für Orga-Team sichtbar |
+| **Administration** | | Nur für Admins sichtbar |
 
 ## Front of Hall (FOH), Bühne, Event WiFi
 
