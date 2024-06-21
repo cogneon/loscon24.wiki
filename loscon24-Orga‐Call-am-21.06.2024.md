@@ -5,3 +5,4 @@
 - [ ] Discord (Kanal für Orga auf loscon24 Server anlegen), Ute fragen, ob Bot Kanäle auf Nachfrage anlegen kann
 - Ablauf nächste Woche (Einladung Discord, Vorab-Webkonferenz, Discord-Test)
 - [ ] Kanal in Discord für Session Pitches (Voting live mit Discord auf Beamer)
+- [ ] Termin mit Hans am Montag um MC-Rolle durchzusprechen
