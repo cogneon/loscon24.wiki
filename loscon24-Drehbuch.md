@@ -45,7 +45,7 @@ Programm: https://pretalx.com/loscon24/schedule/#2024-07-03
 | --- | --- | --- | --- |
 | 08:00 |Orga-Team trifft sich |||
 | 08:30 | Infodesk öffnet | Frank ||
-| 09:00 | Eröffnung Tag 2 | Moderation: tbd., Sandra (online) | Begrüßung, Session-Pitch (pretalx), Session-Vorstellung |
+| 09:00 | Eröffnung Tag 2 | Moderation: Nadine (vor Ort), NN (vor Ort), Sandra (online) | Begrüßung, Session-Pitch (pretalx), Session-Vorstellung |
 | 09:45 | Ende Eröffnung |||
 | 10:00 | Sessionrunde 1 |||
 | 10:45 | Ende Sessionrunde 1 |||
