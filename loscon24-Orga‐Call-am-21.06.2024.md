@@ -1,0 +1,7 @@
+# Themen
+- [ ] NFC Seite ausbauen (Varianten, was man damit machen kann), Kanal zur Smart Card in Discord anlegen, Hinweis dass bei Android NFC ggf eingeschaltet werden muss
+- Merch Bestellung
+- Moderation
+- [ ] Discord (Kanal für Orga auf loscon24 Server anlegen), Ute fragen, ob Bot Kanäle auf Nachfrage anlegen kann
+- Ablauf nächste Woche (Einladung Discord, Vorab-Webkonferenz, Discord-Test)
+- [ ] Kanal in Discord für Session Pitches (Voting live mit Discord auf Beamer)
