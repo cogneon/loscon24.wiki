@@ -34,7 +34,9 @@ Offline: 0% - 100% Skala im Raum tapen
 Online: mit Zettel mehr oder weniger zuhalten
 
 ## Speedspeaking (Offline 4min pro Runde, Online 15min)
-Benedikt: Ton von Teams für den Programmpunkt im Raum ausstellen, Benedikt muss online hören und mit online sprechen können. Fragen für Breakouts einblenden? Timer in Breakouts sichtbar?
+Benedikt: Ton von Teams für den Programmpunkt im Raum ausstellen, Benedikt muss online hören und mit online sprechen können. Fragen 1-3 für Breakouts stehen auch im Programm; Timer in Breakouts sichtbar, wird von Benedikt gestartet
+Anke: Aufforderung Offliner aus Teams gehen, wegen Zuordnung Breakouts
+Sabrina: Bleibt im Online-Hauptraum und kann Onliner "einsammeln", deren Breakout nicht zustande kommt, klappt usw.
 
 Offline: zwei Reihen gegenüber, zu zweit zu Frage austauschen, dann eine Person weiterrücken
 Online: 1x zufällige Breakouts (4er-Gruppen), kompletter Zeitraum
@@ -45,7 +47,7 @@ Frage 2 Welche App ist aktuell deine Lieblings-App auf deinem Handy? (nicht welc
 
 Frage 3 Wenn der bekannte KI-Gandalf dir eine KI-Anwendung schenken würde - seine Zauberkraft macht alles möglich - welche Anwendung wünscht du dir für deinen Alltag?
 
-## "Reihören"(10 Minuten)
+## "Reinhören"(10 Minuten)
 Anschließend kurze Blitzlichter zu Wunsch-Anwendungen von Offliner:innen und Onliner:innen
 (Anke mit Mikrofon in der Burg mit Online-Moderation im Wechsel)
 
