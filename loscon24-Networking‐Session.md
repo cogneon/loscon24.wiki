@@ -7,7 +7,7 @@ Loscon24 – Vernetzungs/Vorstellungszeit
 
 - **Verfügbare Zeit:** 45min?
 - **Moderation vor Ort:** Anke
-- **Moderation online:** NN (ToDo: Nicole oder Sabrina fragen)
+- **Moderation online:** Sabrina 
 - **Breakout-Steuerung:** Benedikt (ggf. Moderation online zu "Co-Organizer" machen)
 
 
@@ -33,8 +33,8 @@ Online: Zettel vor Kamera halten = nein
 Offline: 0% - 100% Skala im Raum tapen
 Online: mit Zettel mehr oder weniger zuhalten
 
-## Speedspeaking (4min pro Runde – 25min)
-Benedikt: Ton von Teams für den Programmpunkt im Raum ausstellen, Benedikt muss online hören und mit online sprechen können
+## Speedspeaking (Offline 4min pro Runde, Online 15min)
+Benedikt: Ton von Teams für den Programmpunkt im Raum ausstellen, Benedikt muss online hören und mit online sprechen können. Fragen für Breakouts einblenden? Timer in Breakouts sichtbar?
 
 Offline: zwei Reihen gegenüber, zu zweit zu Frage austauschen, dann eine Person weiterrücken
 Online: 1x zufällige Breakouts (4er-Gruppen), kompletter Zeitraum
@@ -45,14 +45,14 @@ Frage 2 Welche App ist aktuell deine Lieblings-App auf deinem Handy? (nicht welc
 
 Frage 3 Wenn der bekannte KI-Gandalf dir eine KI-Anwendung schenken würde - seine Zauberkraft macht alles möglich - welche Anwendung wünscht du dir für deinen Alltag?
 
-## Blitzlicht (10 Minuten)
+## "Reihören"(10 Minuten)
 Anschließend kurze Blitzlichter zu Wunsch-Anwendungen von Offliner:innen und Onliner:innen
-(Anke mit Mikrofon in der Burg, ggf. mit Online-Moderation im Wechsel)
+(Anke mit Mikrofon in der Burg mit Online-Moderation im Wechsel)
 
 Abschluss: Map/Padlet zeigen + Cliffhanger RFID-Badges (Simon)
 
 ## Idee nach Lightning Talks (10min)
-**17:55-18:00 Uhr (noch in Teams):** Letzter LT-Slot: Mentimeter (mit neue Gedanken 0-100%, was nehme ich mit Word Cloud) (Benedikt spielt Menti ein)
+**17:55-18:00 Uhr (noch in Teams):** Letzter LT-Slot: Mentimeter ( Wie viel Prozent anregende Gedanken aus Lightning Talks 0-100%, was nehme ich mit Word Cloud) (Benedikt spielt Menti ein)
 
 Welchen Schlüsselbegriff habe ich mir aus den LTs mitgenommen?
 
