@@ -42,7 +42,7 @@
 - [07.06.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-07.06.2024)
 - [14.06.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-14.06.2024)
 - 21.06.
-- 28.06.
+- [28.06.](https://github.com/cogneon/loscon24/wiki/loscon24-Orga%E2%80%90Call-am-26.06.2024)
 - 01.07. - Einsatzbesprechung (Nachmittags)
 - 02.07. - loscon24
 - 12.07.2024 (Retro)
