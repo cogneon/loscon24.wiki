@@ -3,4 +3,5 @@
 - Moderationen Tag 1 und 2
 - Essensbestellung für Montag Mittag: https://cloud.cogneon.de/apps/forms/s/EXFJEKp68LxGyX468mz9cKJK
 - Drehbuch finalisieren
+- Evaluationskonzept: Was interessiert uns, ist "hybrides Erlebnis"  neben der allgemeinen NPS Bewertung noch ein Thema für Loscon24, ist es KI, ist es....?
 - Einweisung Anda Di 9 Uhr (Frank, Hans)
