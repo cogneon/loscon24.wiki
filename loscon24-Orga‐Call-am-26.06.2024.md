@@ -5,3 +5,4 @@
 - Drehbuch durchsprechen damit alle den Ablauf kennen und offene Punkte identifizieren
 - Evaluationskonzept: Was interessiert uns, ist "hybrides Erlebnis"  neben der allgemeinen NPS Bewertung noch ein Thema für loscon24, ist es KI, ist es....?
 - Einweisung Anda Di 9 Uhr (Frank, Hans)
+- Nicole ist online, wer übernimmt die Offline-Buddy-Funktion für die Online-Orga-Crew?
