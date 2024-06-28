@@ -84,6 +84,8 @@ Sandra, Moderatorin mit ansteckendem Lachen, verbindet Menschen schneller als WL
 
 Bitte postet diese Kurzbeschreibung in Discord im Kanal … Packt gern auch eure URL (Website, LinkedIn o.ä. dazu)
 
+Simon: nach Lightning Talk Map (padlet zeigen und erklären)
+
 # Offene Punkte 
 Sind geklärt, oder?
 - Simon: bei Breakouts müssen sich ALLE Vor-Ort-Leute aus Teams auswählen
