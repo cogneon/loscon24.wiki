@@ -32,7 +32,7 @@ Programm: https://pretalx.com/loscon24/schedule/
 | 15:00 | Beginn Networking Session | Anke ||
 | 16:00 | Ende Networking Session || In Teams bleiben? |
 |17:00 | Beginn Lightning Talks | Simon ||
-| 18:00 | Ende Lightning Talks || Danach Vernetzungsaktion? |
+| 18:00 | Ende Lightning Talks || Danach Vernetzungsaktion, Mentimeter |
 | Bis 18:00 | Anlieferung Buffet || Metzgerei Meyer |
 | 18:15 | Beginn Abendessen |||
 | 20:00 | Beginn Prompting Battle |||
