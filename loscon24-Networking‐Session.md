@@ -56,8 +56,8 @@ Abschluss: Map/Padlet zeigen + Cliffhanger RFID-Badges (Simon)
 ## Idee nach Lightning Talks (10min)
 **17:55-18:00 Uhr (noch in Teams):** Letzter LT-Slot: Mentimeter
 
-1. Wie viel Prozent anregende Gedanken aus Lightning Talks 0-100%, was nehme ich mit Word Cloud) (Benedikt spielt Menti ein)
-2. Welchen Schlüsselbegriff habe ich mir aus den LTs mitgenommen? (Word Cloud)
+1. Wie sehr haben Dich die Lightning Talks Dich inspiriert? (0-100% Skala) (Benedikt spielt Menti ein)
+2. Besonders inspirierend fand ich folgende (drei) Schlüsselbegriffe (Wortwolke)
 
 **Ab 18:00 Uhr:**
 Aufforderung sich zu den beiden Mentimeter-Fragen direkt mit jemandem auszutauschen (Anke)
