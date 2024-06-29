@@ -47,6 +47,12 @@ Frage 2 Welche App ist aktuell deine Lieblings-App auf deinem Handy? (nicht welc
 
 Frage 3 Wenn der bekannte KI-Gandalf dir eine KI-Anwendung schenken würde - seine Zauberkraft macht alles möglich - welche Anwendung wünscht du dir für deinen Alltag?
 
+**Text für Programm**
+Austausch und Vernetzung sind die zentralen Ziele der lernOS Convention für die lernOS Community. Damit ihr einen ersten Überblick bekommt, wer alles da ist, haben wir uns etwas überlegt! U.a. anderem wird es um folgende Fragen gehen:
+Was führt dich zur loscon24? Warum bist du heute hier?
+Welche App ist aktuell deine Lieblings-App auf deinem Handy? (nicht welche nutzt du am häufigsten)
+Wenn der bekannte KI-Gandalf dir eine KI-Anwendung schenken würde - seine Zauberkraft macht alles möglich - welche Anwendung wünscht du dir für deinen Alltag?
+
 ## "Reinhören"(10 Minuten)
 Anschließend kurze Blitzlichter zu Wunsch-Anwendungen von Offliner:innen und Onliner:innen
 (Anke mit Mikrofon in der Burg mit Online-Moderation im Wechsel)
