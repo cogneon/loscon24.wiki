@@ -41,6 +41,7 @@ Programm: https://pretalx.com/loscon24/schedule/
 
 # Tag 2
 Programm: https://pretalx.com/loscon24/schedule/#2024-07-03
+
 [Moderation #loscon24 Tag 2.docx](https://github.com/user-attachments/files/16039060/Moderation.loscon24.Tag.2.docx)
 
 | Wann | Was | Wer | Bemerkung |
