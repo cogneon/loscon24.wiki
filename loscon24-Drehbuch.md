@@ -33,11 +33,11 @@ Programm: https://pretalx.com/loscon24/schedule/
 | 16:00 | Ende Networking Session || In Teams bleiben? |
 | 16:25 | Teams-Meeting eröffnen | Dorothea Winter mach Remote Impuls, wählt sich ca. 16:30h ein, 16:40 startet Impuls, Technik wie oben, Dorothea ins Spotlight; Übergang LT fließend |
 | 17:00 | Beginn Lightning Talks | Simon | Folien von Presenter PC geteilt, Closeup Kamera & Kamera Bühne im Spotlight PLUS Remtote LT-Talker |
-| 18:00 | Ende Lightning Talks || Danach Vernetzungsaktion, Mentimeter |
+| 18:00 | Ende Lightning Talks || Danach Vernetzungsaktion, [Mentimeter](https://www.menti.com/alsiftbkhwbb) von Simon Bühne geteilt (menti.com, 2575 4518), danach Teams verlassen NICHT BEENDEN |
 | Bis 18:00 | Anlieferung Buffet || Metzgerei Meyer |
-| 18:15 | Beginn Abendessen |||
-| 20:00 | Beginn Prompting Battle |||
-| 21:30 | Ende Prompting Battle |||
+| 18:15 | Beginn Abendessen & Musik || Audio über Presenter PC in Discord-Kanal geteilt |
+| 20:00 | Beginn Prompting Battle || 19:40h Teams öffnen, Bild von Videosplitter von Presenter PC, Audioeinspieler intro, prompting, outro von iPad Simon an FOH, Video von Bühne und FOH im Spotlight (testen, ob groß genug) |
+| 21:30 | Ende Prompting Battle || Teams verlassen NICHT BEENDEN |
 | 22:00 | Ende Tag 1 || Nachtruhe Jugendherberge, alle müssen raus |
 
 # Tag 2
@@ -49,6 +49,7 @@ Programm: https://pretalx.com/loscon24/schedule/#2024-07-03
 | --- | --- | --- | --- |
 | 08:00 |Orga-Team trifft sich |||
 | 08:30 | Infodesk öffnet | Frank ||
+| 08:30 | Teams öffnen |||
 | 09:00 | Eröffnung Tag 2 | Moderation: Nadine (vor Ort), Sandra (online) | Grußwort Karlheinz, Session-Pitch & Voting (pretalx, Discord), Hans (vor Ort) kurze Technikeinweisung
 | 09:45 | Ende Eröffnung |||
 | 10:00 | Sessionrunde 1 |||
