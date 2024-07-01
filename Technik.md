@@ -13,9 +13,9 @@
 - Reaktionen zulassen: Ja
 - Anwesenheitsbericht zulassen: Ja
 - Ankündigen, wenn Personen, die sich einwählen, hinzukommen oder gehen: Nein
-- Wählen Sie Mitorganisatoren aus: TBD!!!
+- Wählen Sie Mitorganisatoren aus: Benedikt
 - Wer präsentieren kann: Jeder
-- Dolmetscher aktivieren: TBD!!!
+- Dolmetscher aktivieren: Nein
 - Teilnehmernamen ausblenden: Nein
 - Automatisch Aufzeichnen und Transkribieren: Nein
 - Wer darf aufzeichnen: Organisatoren, Mitorganisatoren und Referenten
