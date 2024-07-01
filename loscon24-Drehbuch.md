@@ -49,20 +49,20 @@ Programm: https://pretalx.com/loscon24/schedule/#2024-07-03
 | --- | --- | --- | --- |
 | 08:00 |Orga-Team trifft sich |||
 | 08:30 | Infodesk öffnet | Frank ||
-| 08:30 | Teams öffnen |||
+| 08:30 | Teams öffnen || Teams öffnen, Bühnen PC einwählen, Kameras & Mikros FOH testen (danach aus), Totale Kamera von Presenter PC mit Overlay "Um 09:00 Uhr startet die loscon24", Teams Recording starten (spätestens 08:50h) |
 | 09:00 | Eröffnung Tag 2 | Moderation: Nadine (vor Ort), Sandra (online) | Grußwort Karlheinz, Session-Pitch & Voting (pretalx, Discord), Hans (vor Ort) kurze Technikeinweisung
-| 09:45 | Ende Eröffnung |||
-| 10:00 | Sessionrunde 1 |||
-| 10:45 | Ende Sessionrunde 1 |||
+| 09:45 | Ende Eröffnung || Teams verlassen, NICHT BEENDEN, Aufnahme beenden |
+| 10:00 | Sessionrunde 1 || Aufzeichnung starten/stoppen Benedikt |
+| 10:45 | Ende Sessionrunde 1 || Aufzeichnung starten/stoppen Benedikt |
 | 11:00 | Sessionrunde 2 |||
-| 11:45 | Ende Sessionrunde 2 |||
+| 11:45 | Ende Sessionrunde 2 || Aufzeichnung starten/stoppen Benedikt |
 | 11:45 | Mittagspause || Restaurant Jugendherberge |
-| 13:15 | Sessionrunde 2 |||
-| 14:00 | Ende Sessionrunde 2 |||
-| 14:15 | Sessionrunde 1 |||
-| 15:00 | Ende Sessionrunde 1 |||
-| 15:15 | Beginn Abschlussrunde | Moderation: tbd. ||
-| 16:00 | Tag 2 Ende |||
+| 13:15 | Sessionrunde 3 || Aufzeichnung starten/stoppen Benedikt |
+| 14:00 | Ende Sessionrunde 3 |||
+| 14:15 | Sessionrunde 4 || Aufzeichnung starten/stoppen Benedikt |
+| 15:00 | Ende Sessionrunde 4 |||
+| 15:15 | Beginn Abschlussrunde | Moderation: tbd. | 14:45h Teams öffnen und testen wie oben, ab 15:00 Bild/Ton gemutet mit Info von Presenter PC "Ab 15:15h startet die Abschlussrunde" |
+| 16:00 | Tag 2 Ende || Teams verlassen, NICHT BEENDEN, Aufnahme beenden |
 
 ## Post mortem
 | Wann | Was | Wer | Bemerkung |
