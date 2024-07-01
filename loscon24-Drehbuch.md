@@ -24,14 +24,15 @@ Programm: https://pretalx.com/loscon24/schedule/
 | Wann | Was | Wer | Bemerkung |
 | --- | --- | --- | --- |
 | 08:00 | Orga-Team trifft sich |||
-|09:00 | Infodesk öffnet für Coworking | Frank | Ausgabe Essensmarken, mit Burg klären |
+| 09:00 | Infodesk öffnet für Coworking | Frank | Ausgabe Essensmarken, mit Burg klären |
 | 11:45 | Mittagessen || Restaurant Jugendherberge |
-| 12:30 | Teams-Meeting eröffnen || T-15-Ablauf definieren |
-|13:00 | Eröffnung der loscon | Moderation: Christian, Viktoria ||
-| 14:30 | Ende Impulsvorträge || In Teams bleiben? |
+| 12:30 | Teams-Meeting eröffnen || Teams öffnen, Bühnen PC einwählen, Kameras & Mikros FOH testen (danach aus), Totale Kamera von Bühne mit Overlay "Um 13:00 Uhr startet die loscon24", Teams Recording starten (spätestens 12:50h) |
+| 13:00 | Eröffnung der loscon | Moderation: Christian, Viktoria, Sandra (online) | Video loscon24-opening.pptx per PPT live von FOH abspielen, Video endet auf Feuerwerk->Konfettikananonen (mit Hans besprechen), nach Video teilen beenden, Kamera auf Bühne total, Video FOH und Bühne ins Spotlight setzen (ganztags) |
+| 14:10 | Ende Impulsvorträge || Teams verlassen, NICHT BEENDEN, Aufnahme beenden |
 | 15:00 | Beginn Networking Session | Anke ||
 | 16:00 | Ende Networking Session || In Teams bleiben? |
-|17:00 | Beginn Lightning Talks | Simon ||
+| 16:25 | Teams-Meeting eröffnen | Dorothea Winter mach Remote Impuls, wählt sich ca. 16:30h ein, 16:40 startet Impuls, Technik wie oben, Dorothea ins Spotlight; Übergang LT fließend |
+| 17:00 | Beginn Lightning Talks | Simon | Folien von Presenter PC geteilt, Closeup Kamera & Kamera Bühne im Spotlight PLUS Remtote LT-Talker |
 | 18:00 | Ende Lightning Talks || Danach Vernetzungsaktion, Mentimeter |
 | Bis 18:00 | Anlieferung Buffet || Metzgerei Meyer |
 | 18:15 | Beginn Abendessen |||
