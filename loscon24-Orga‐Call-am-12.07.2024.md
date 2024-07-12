@@ -1,6 +1,8 @@
 # Themen
+- DANKEEEEE!!!
 - Auslagenerstattung Orga-Team
 - Goodie Bag Orga-Team (Tasse + Suri)
 - Retro (Pad)
-- loscon25 Termin
-- loscon25 Orga-Team (wer ist wieder mit dabei?)
+- BCoC Aktion wg. Session mit Torsten/Pivi nötig?
+- loscon25 Termin 1./2.7.
+- loscon25 Orga-Team (wer ist wieder mit dabei? Im Pad eintragen oder mir sagen)
