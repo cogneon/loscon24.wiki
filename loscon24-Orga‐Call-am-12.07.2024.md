@@ -6,5 +6,6 @@
 - BCoC Aktion wg. Session mit Torsten/Pivi nötig?
    - Pivi fragen, ob wir Aufzeichnung schneiden wollen
    - Room Buddy Rolle schärfen, kümmert sich Room Buddy "nur" um Technik, oder ist man auch Co-Moderation? (CCC Heralde)
+- Rolle Room Buddy: Onliner noch stärker einbinden, Online-Room-Buddy, ggf. Person aus der Session, die online ist?
 - loscon25 Termin 1./2.7.
 - loscon25 Orga-Team (wer ist wieder mit dabei? Im Pad eintragen oder mir sagen)
